@@ -35,6 +35,10 @@ Riksarkivet loggar användarens IP-adress för statistikändamål, se [användni
 
 En reverse proxy kan sättas upp med t.ex. [Apache HTTP Server](https://httpd.apache.org/) eller [NGINX](https://www.nginx.com/).
 
+**Exempel:** [reverse proxy med Apache HTTP Server](Proxy-httpd)
+
+**Exempel:** [reverse proxy med Nginx](Proxy-Nginx)
+
 ### Version 3.0
 
 https://lbiiif.riksarkivet.se/{bild-id}/{region}/{storlek}/{rotation}/{färgmodell}.jpg
