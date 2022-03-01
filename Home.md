@@ -6,9 +6,9 @@ Dataplattformen är en samling tjänster och APIer som gör Riksarkivets publika
 
 ## API-dokumentation
 
-### [OAI-PMH](docs/OAI-PMH.md)
+### [OAI-PMH](OAI-PMH)
 
-### [IIIF](docs/IIIF.md)
+### [IIIF](IIIF.md)
 
 ----
-## [Användningsvillkor](TOS.md)
+## [Användningsvillkor](https://sok.riksarkivet.se/om-soktjansten?infosida=anvandningsvillkor-API)
