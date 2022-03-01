@@ -4,9 +4,9 @@ Hur dataelement i EAD-filen motsvarar presentationen i söktjänsten.
 
 ## Volym
 
-[Exempelfil 1 (SE/ULA/10012/A I/1)](examples/data/ra-ead-volym-se-ula-10012-aI1.xml)
+[Exempelfil 1 (SE/ULA/10012/A I/1)](../../tree/main/docs/examples/data/ra-ead-volym-se-ula-10012-aI1.xml)
 
-[Exempelfil 2 (SE/KrA/0414/0028/0006)](examples/data/ra-ead-volym-se-kra-0414-0028-0006.xml)
+[Exempelfil 2 (SE/KrA/0414/0028/0006)](../../tree/main/docs/examples/data/ra-ead-volym-se-kra-0414-0028-0006.xml)
 
 ### Titel
 
@@ -99,7 +99,7 @@ Referenskodens två första element anger arkivinstitution. I exemplet är det *
 
 ## Serie
 
-[Exempelfil (SE/ULA/10012/A I)](examples/data/ra-ead-serie.xml)
+[Exempelfil (SE/ULA/10012/A I)](../../tree/main/docs/examples/data/ra-ead-serie.xml)
 
 EAD-data för en serie har samma grundläggande uppbyggnad som för en volym. Data för volymerna i serien finns sedan som element nästade under 
         
@@ -131,7 +131,7 @@ EAD-data för en serie har samma grundläggande uppbyggnad som för en volym. Da
 
 ## Arkiv
 
-[Exempelfil (SE/ULA/10012)](examples/data/ra-ead-arkiv.xml)
+[Exempelfil (SE/ULA/10012)](../../tree/main/docs/examples/data/ra-ead-arkiv.xml)
 
 EAD-data för ett arkiv följer också samma grunläggande mönster. Serier i arkivet finns som element nästade under 
         
