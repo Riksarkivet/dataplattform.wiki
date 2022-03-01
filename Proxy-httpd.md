@@ -17,3 +17,8 @@ LoadModule proxy_module modules/mod_proxy.so
 LoadModule proxy_http_module modules/mod_proxy_http.so
 LoadModule ssl_module modules/mod_ssl.so
 ```
+## Docker-container
+
+Det finns en färdig konfiguration av Apache HTTP Server i Docker/Docker-compose i detta repo i
+
+https://github.com/Riksarkivet/dataplattform/tree/main/docs/examples/iiif_reverse_proxy/httpd
