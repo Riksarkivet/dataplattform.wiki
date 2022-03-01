@@ -84,5 +84,5 @@ Svaret innehåller fullständiga data för en post i angivet dataformat (apeEAD 
 
 Beskrivning av EAD-data för arkivenheter:
 
-* [Riksarkivets EAD](RA-EAD.md)
-* [APE-EAD](APE-EAD.md)
+* [Riksarkivets EAD](RA-EAD)
+* [APE-EAD](APE-EAD)
