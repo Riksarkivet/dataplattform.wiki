@@ -21,7 +21,13 @@ Alla anrop använder HTTP GET.
 
 ### Svar (response)
 
-Svaret för alla IIIF Image-anrop har **content-type: image/jpeg**. Felaktiga anrop ger statuskod **400 BadRequest**, **404 Not Found** eller **501 Not Implemented**.
+Svaret för alla IIIF Image-anrop har **content-type: image/jpeg**. Felaktiga anrop ger statuskod:
+
+* **400 BadRequest**, delaktiga parametrar
+* **403 Forbidden**, bilden saknar rättighstemärkning
+* **404 Not Found**, bilden saknas
+* **429 Too many requests**, klienten har överskridit *rate limit*, headers X-RateLimit-xxx anger gränsen och tid när det går att upprepa anropet
+* **501 Not Implemented**, ej implementerad funktion
 
 ### Proxy för IIIF Image
 
