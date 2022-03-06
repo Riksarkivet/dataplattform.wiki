@@ -166,23 +166,10 @@ Collection på toppnivån innehåller referenser till följande parallella sorte
 <hr>
 
 <details>
-  <summary><strong>Register</strong> - https://lbiiif.riksarkivet.se/collection/register</summary>
-</details>
-<hr>
-
-<details>
-  <summary><strong>Arkivinstitution</strong> - https://lbiiif.riksarkivet.se/collection/arkivinstitution</summary>
-</details>
-<hr>
-
-<details>
-  <summary><strong>Ort</strong> - https://lbiiif.riksarkivet.se/collection/ort</summary>
-</details>
-<hr>
-
-<details>
   <summary><strong>Tid</strong> - https://lbiiif.riksarkivet.se/collection/tid</summary>
 </details>
+
+Fler sorteringar tillkommer efter hand, t.ex. **Ort**.
 
 #### Interna referenser
 
