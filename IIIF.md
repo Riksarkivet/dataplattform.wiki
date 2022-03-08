@@ -176,3 +176,17 @@ Fler sorteringar tillkommer efter hand, t.ex. **Ort**.
 På nedersta nivå, som normalt motsvarar arkivenheter av typen **serie**, innehåller en Collection referenser till Manifest, som normalt motsvarar arkivenheter av typen **volym**. Interna referenser, till volymer i andra serier (**Se:** i Riksarkivets söktjänst), är inkluderade i **items**-listan om de hänvisar inom samma arkiv. Referenser till volymer i andra arkiv visas i söktjänsten men följer inte med i IIIF Collections på grund av tekniska begränsningar.
 
 Presentationsresursernas innehåll och struktur finns beskrivna i [specifikation för Presentation API](https://iiif.io/api/presentation/3.0/).
+
+## CORS
+
+IIIF-tjänsten skickar inte automatiskt response header
+
+    Access-Control-Allow-Origin: *
+
+då detta inte fungerar med lösningar i Riksarkivets söktjänst. En API-klient som behöver CORS-stöd kan skicka med request header
+
+    Origin: https://domain.tld
+
+och få tillbaka response header 
+
+    Access-Control-Allow-Origin: https://domain.tld
