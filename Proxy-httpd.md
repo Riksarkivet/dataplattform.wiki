@@ -9,6 +9,13 @@ SSLProxyEngine on
 
 ProxyPass "/iiif"  "https://lbiiif.riksarkivet.se"
 ProxyPassReverse "/iiif"  "https://lbiiif.riksarkivet.se"
+
+# CORS header läggs till response
+Header set Access-Control-Allow-Origin "*"
+# Custom User-Agent
+RequestHeader set User-Agent "Riksarkivet Proxy Example httpd/1.0"
+# Nollställ Do Not Track så att anrop via proxyn kan statistikföras
+RequestHeader set DNT "0"
 ```
 Modulerna **mod_proxy**, **mod_proxy_http** och **mod_ssl** måste vara aktiva.
 
