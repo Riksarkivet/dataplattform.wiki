@@ -191,6 +191,13 @@ och få tillbaka response header
 
     Access-Control-Allow-Origin: https://domain.tld
 
+Med en egen reverse proxy mot IIIF-tjänsten går det också att sätta response header
+
+    Access-Control-Allow-Origin: https://domain.tld
+
+för alla anrop. Se [reverse proxy med Apache HTTP Server](Proxy-httpd) och [reverse proxy med Nginx](Proxy-Nginx) för exempel på hur konfigurationen kan se ut.
+
+
 ## Hitta bild-id från arkivenhet/pid
 
 Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc.) har en persistent identifierar (pid) som kan användas för att länka till arkivenhetens presentation i söktjänsten, t.ex. 2Yz2ClKdn2VMeUXQcoZOO6 som via https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 länkar till volymen SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, Filip Orliks ukrainska konstitution. Volymen har bilder, för att hitta bild-id 
