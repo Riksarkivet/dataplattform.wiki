@@ -1,0 +1,10 @@
+# IIIF
+
+## Reverse proxy
+
+Det finns flera fördelar med att använda en reverse proxy för IIIF-tjänsten. Framförallt blir loggning och statistik mer rättvisande för både Riksarkivets del och den externa tjänsten. Därför finns här två enkla exempel på proxy-konfiguration, för Apache HTTP Server (httpd) och Nginx. Båda exemplen innehåller en [Docker](https://www.docker.com/) och [Docker Compose](https://docs.docker.com/compose/)-setup för att köra proxy-tjänsten. Docker Compose är inte strikt nödvändig då exemplen exekverar en container i taget, men det är enkelt att köra och enkelt att utöka.
+
+_Observera exemplen innehåller minimala konfigurationer, inte en komplett webbserver-setup._
+
+* [IIIF reverse proxy (Apache HTTP Server)](Proxy-httpd)
+* [IIIF reverse proxy (Nginx)](Proxy-nginx)
