@@ -11,4 +11,4 @@ _Observera exemplen innehåller minimala konfigurationer, inte en komplett webbs
 
 ## IIIF Presentation, Collection browser
 
-Med proxy-exemplen följer en [enkel webapp](IIIF Collection browser) för att bläddra i IIIF Collection-trädet och visa bilder för att visa hur man kan använda IIIF Presentation-APIet.
+Med proxy-exemplen följer en [enkel webapp](IIIF-Collection-browser) för att bläddra i IIIF Collection-trädet och visa bilder för att visa hur man kan använda IIIF Presentation-APIet.
