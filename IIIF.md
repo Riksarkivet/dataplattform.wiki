@@ -197,6 +197,11 @@ Med en egen reverse proxy mot IIIF-tjänsten går det också att sätta response
 
 för alla anrop. Se [reverse proxy med Apache HTTP Server](Proxy-httpd) och [reverse proxy med Nginx](Proxy-Nginx) för exempel på hur konfigurationen kan se ut.
 
+## Rättigheter
+
+IIIF Presentation- och IIIF Image-APIerna ger tillgång till data som berör öppet (ej sekretessbelagt) arkivmaterial som är äldre än 110 år.
+
+IIIF Presentation manifest och IIIF Image är tillgängliga för bildmaterial som har explicit rättighetsmärkning. Tilldelning av rättighetsmärkning är ett pågående arbete.
 
 ## Hitta bild-id från arkivenhet/pid
 
