@@ -2,7 +2,7 @@
 
 The National Archives publish data to [Archives Portal Europe](https://www.archivesportaleurope.net/sv) via [OAI-PMH](https://www.openarchives.org/pmh/). OAI-PMH is a standard protocol for *metadata harvesting*, i.e. collection of metadata from different sources. OAI-PMH uses HTTP for request and response, with the response in XML format (content-type: text/xml).
 
-OAI-PMH is intended for harvesting, i.e. mass retrieval for processing and storing in other systems. There are no search or sorting facilities. If you know the ifentifier (reference code) for a specific record, it is possible to retrieve full metadata for that record using the method [**GetRecord**](#getrecord).
+OAI-PMH is intended for harvesting, i.e. mass retrieval for processing and storing in other systems. There are no search or sorting facilities. If you know the ifentifier (reference code) for a specific record, it is possible to retrieve full metadata for that record using the method [**GetRecord**](#get-record).
 
 ## Riksarkivets OAI-PMH Repository
 
