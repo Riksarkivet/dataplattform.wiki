@@ -1,3 +1,5 @@
+[Swedish version](https://github.com/Riksarkivet/dataplattform/wiki)
+
 # National Archives of Sweden data platform
 
 The data platform is a collection of services and APIs which make the public data of the National Archives available for reuse in other systems.
