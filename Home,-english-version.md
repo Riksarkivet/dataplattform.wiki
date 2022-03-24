@@ -4,11 +4,11 @@ The data platform is a collection of services and APIs which make the public dat
 
 ## API documentation
 
-### [OAI-PMH](OAI-PMH)
+### [OAI-PMH](OAI-PMH-en)
 
 Open Archives Initiative - Protocol for Metadata Harvesting
 
-### [IIIF](IIIF)
+### [IIIF](IIIF-en)
 
 International Image Interoperability Framework
 
