@@ -1,3 +1,5 @@
+[English version](Home-english-version)
+
 # Riksarkivet dataplattform
 
 Dataplattformen är en samling tjänster och APIer som gör Riksarkivets publika data tillgängliga för återanvändning i andra system.
