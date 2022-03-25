@@ -1,1 +1,1 @@
-[Ett enkelt Python-program](docs/examples/iiif_presentation/pid_to_image_id.py) för att läsa ut IIIF manifest-URI från arkivenhetens persistenta id.
+[Ett enkelt Python-program](../docs/examples/iiif_presentation/pid_to_image_id.py) för att läsa ut IIIF manifest-URI från arkivenhetens persistenta id.
