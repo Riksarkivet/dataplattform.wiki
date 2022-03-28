@@ -84,5 +84,5 @@ The response contains complete data for a singe record in the specified data for
 
 Description of EAD data for archival records:
 
-* [National Archives EAD](RA-EAD)
-* [APE-EAD](APE-EAD)
+* [National Archives EAD](RA-EAD-english-version)
+* [APE-EAD](APE-EAD-english-version)
