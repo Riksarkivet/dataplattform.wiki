@@ -49,7 +49,7 @@ Referenskoden är egentligen **SE/ULA/10012/A I/1**, mellanslaget försvinner i 
       ...
       <unitdate calendar="gregorian" era="ce" normal="1752/1764" encodinganalog="3.1.3">1752--1764</unitdate>
 
-unitdate-elementets textinnehåll är ustrukturerat, där kan förekomma kvalificerande förklaring ("osäker" etc.). Om arkivenheten har entydigt årtal i dateringsfälten innehåller attributet **normal** en standardrepresentation av tidpunkten eller tidsspannet **YYYY[/YYYY]**.
+unitdate-elementets textinnehåll är ostrukturerat, där kan förekomma kvalificerande förklaring ("osäker" etc.). Om arkivenheten har entydigt årtal i dateringsfälten innehåller attributet **normal** en standardrepresentation av tidpunkten eller tidsspannet **YYYY[/YYYY]**.
   
 ### Villkor
   
