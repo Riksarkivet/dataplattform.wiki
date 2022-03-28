@@ -1,4 +1,4 @@
-[Svensk version](RA-EAD)
+[Swedish version](RA-EAD)
 
 # Archival records in National Archives EAD format
 
