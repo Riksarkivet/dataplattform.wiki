@@ -1,3 +1,5 @@
+[Svensk version](RA-EAD)
+
 # Archival records in National Archives EAD format
 
 EAD elements and the corresponding presentation in the [search service](https://sok.riksarkivet.se/).
