@@ -4,87 +4,85 @@ The National Archives publish data to [Archives Portal Europe](https://www.archi
 
 OAI-PMH is intended for harvesting, i.e. mass retrieval for processing and storing in other systems. There are no search or sorting facilities. If you know the ifentifier (reference code) for a specific record, it is possible to retrieve full metadata for that record using the method [**GetRecord**](#get-record).
 
-## Riksarkivets OAI-PMH Repository
+## National Archives OAI-PMH Repository
 
-### Adress (URL)
+### Address (URL)
 
 https://oai-pmh.riksarkivet.se/OAI
 
-### Metoder
+### Methods
 
-Riksarkivets OAI-PMH Repository stöder följande OAI-PMH-metoder "verb":
+The National Archives OAI-PMH Repository supports the following OAI-PMH methods "verbs":
 
 #### Identify
 
 https://oai-pmh.riksarkivet.se/OAI?verb=Identify
 
-Svaret innehåller grundläggande information om tjänsten.
-
-
+The response contains basic information about the service.
 
 #### List metadata formats
 
 https://oai-pmh.riksarkivet.se/OAI?verb=ListMetadataFormats
 
-Svaret listar de XML-format för metadata som tjänsten stöder. 
+The response lists the XML fromts for metadata which the service supports.
 
-OBS! tjänsten stöder inte query-parametern identifier={identifier} för att lista vilka metadataformat som är tillgängliga för en specifik post.
+NB! the service does not support the query parameter identifier={identifier} to list which metadata formats are available for a single record.
 
-* [Encoded Archival Description, anpassad för Archives Portal Europe (apeEAD)](http://wiki.archivesportaleurope.net/index.php/apeEAD), [XML-schemat för apeEAD](https://www.archivesportaleurope.net/Portal/profiles/apeEAD.xsd) är ett subset av [XML-schemat för EAD2002](http://www.loc.gov/ead/ead.xsd)
-* [Encoded Archival Description, anpassad för Riksarkivet (RA-EAD)](http://xml.ra.se/ead/RA_EAD.xsd), 
+* [Encoded Archival Description, Archives Portal Europe adaptation (apeEAD)](http://wiki.archivesportaleurope.net/index.php/apeEAD), [XML schema for apeEAD](https://www.archivesportaleurope.net/Portal/profiles/apeEAD.xsd) is a subset of [XML schemat for EAD2002](http://www.loc.gov/ead/ead.xsd)
+* [Encoded Archival Description, National Archives adaptation (RA-EAD)](http://xml.ra.se/ead/RA_EAD.xsd), another subset of [XML schemat for EAD2002](http://www.loc.gov/ead/ead.xsd)
 
 #### List datasets
 
 https://oai-pmh.riksarkivet.se/OAI?verb=ListAllAuth
 
-Svaret listar de dataset som finns tillgängliga för **ListIdentifier**. OBS! metoden ListAllAuth ingår inte i OAI-PMH-standarden, resultatet refererar till OAI-PMH:s XML-schema men validerar inte mot det.
+The response lists the datasets available for **ListIdentifier** calls. NB! the ListAllAuth method is not part of the OAI-PMH standard. The result refers to the OAI-PMH XML schema, but cannot be validated against the schema.
 
 #### List sets
 
-Tjänsten stöder inte metoden **ListSets**.
+The service does not support the method **ListSets**.
 
 #### List identifiers
 
 https://oai-pmh.riksarkivet.se/OAI/{dataset}?verb=ListIdentifiers
 
-t.ex.
+e.g.
 
 https://oai-pmh.riksarkivet.se/OAI/SE_ULA?verb=ListIdentifiers
 
-Svaret listar alla identifierare för poster i datasetet. Tjänsten stöder inte filtrering på posternas tidsstämplar med query-parametrarna **from** och **until**. Tidsstämplarna finns dock med i svaret så system som anropar **ListIdentifiers** kan göra motsvarande filtrering.
+The response lists all identifiers for records in the dataset. The service supports filtering on the records' timestamps by using the query parameters **from** and **until**.
 
-Notera att datasetets id måste anges i adressen (/SE_ULA i exemplet).
+Note that the dataset id **must** be specified in the address (/SE_ULA in the exemplet).
 
 #### List records
 
-Tjänsten stöder inte metoden **ListRecords**. För att hämta kompletta data om ett dataset, använd ListIdentifiers och ett anrop till GetRecord för varje identifierare.
+The service does not support the **ListRecords** method. To fetch the complete data of a dataset, use ListIdentifiers and then a GetRecord call for each identifier.
 
 #### Get record
 
 https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier={identifier}&metadataPrefix={metadata-prefix}
 
-där **metadata-prefix** skall vara en av
+where **metadata-prefix** must be one of
 
-|prefix     |metadataformat                     |
-|-----------|-----------------------------------|
-|oai_ape_ead|EAD XML, anpassning för APE        |
-|oai_ra_ead |EAD XML, anpassning för Riksarkivet|
+|prefix     |metadata format                      |
+|-----------|-------------------------------------|
+|oai_ape_ead|EAD XML, APE adaptation              |
+|oai_ra_ead |EAD XML, National Archives adaptation|
 
-**identifier** är Riksarkivets *referenskod*, t.ex. 
+**identifier** is the National Archives *reference code*, e.g.
 
-* **SE/ULA/10012** - Alunda kyrkoarkiv (arkiv)
-* **SE/ULA/10012/A 1** - Husförhörslängder (serie)
-* **SE/ULA/10012/A 1/1** - 1752 - 1764 (volym)
+* **SE/ULA/10012** - Alunda kyrkoarkiv (archive)
+* **SE/ULA/10012/A 1** - Husförhörslängder (series)
+* **SE/ULA/10012/A 1/1** - 1752 - 1764 (volume)
 
-Observera att om identifieraren innehåller mellanslag " " så ska dessa URL-kodas med **"+"** (inte **"%20"**).
+Note that if the identifier contains blank spaces " ", these must be UR encoded using **"+"** (not **"%20"**).
 
-Exempel:
+Example:
 
 https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE/ULA/10012/A+1&metadataPrefix=oai_ape_ead
 
-Svaret innehåller fullständiga data för en post i angivet dataformat (apeEAD eller RA-EAD). [EAD (Encoded Archival Description)](https://www.loc.gov/ead/) är ett standardiserat XML-format för överföring av arkivinformation. Riksarkivets OAI-PMH-tjänst kan som beskrivs ovan leverera data i två olika EAD-baserade format.
+The response contains complete data for a singe record in the specified data format (apeEad or RA-EAD). [EAD (Encoded Archival Description)](https://www.loc.gov/ead/) is a standard XML format for exchanging archival information. The National Archives OAI-PMH service can, as described above, deliver data in two different EAD based formats.
 
-Beskrivning av EAD-data för arkivenheter:
+Description of EAD data for archival records:
 
-* [Riksarkivets EAD](RA-EAD)
+* [National Archives EAD](RA-EAD)
 * [APE-EAD](APE-EAD)
