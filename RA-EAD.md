@@ -1,5 +1,7 @@
 # Arkivenheter i Riksarkivets EAD-format
 
+[English version](RA-EAD-english-version)
+
 Hur dataelement i EAD-filen motsvarar presentationen i [söktjänsten](https://sok.riksarkivet.se/).
 
 ## Volym
@@ -133,7 +135,7 @@ EAD-data för en serie har samma grundläggande uppbyggnad som för en volym. Da
 
 [Exempelfil (SE/ULA/10012)](../../tree/main/docs/examples/data/ra-ead-arkiv.xml)
 
-EAD-data för ett arkiv följer också samma grunläggande mönster. Serier i arkivet finns som element nästade under 
+EAD-data för ett arkiv följer också samma grundläggande mönster. Serier i arkivet finns som element nästade under 
         
     <dsc type="othertype">
       ...
