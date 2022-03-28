@@ -1,6 +1,6 @@
 # Arkivenheter i Riksarkivets EAD-format
 
-Hur dataelement i EAD-filen motsvarar presentationen i söktjänsten.
+Hur dataelement i EAD-filen motsvarar presentationen i [söktjänsten](https://sok.riksarkivet.se/).
 
 ## Volym
 
