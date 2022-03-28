@@ -20,8 +20,6 @@ https://oai-pmh.riksarkivet.se/OAI?verb=Identify
 
 Svaret innehåller grundläggande information om tjänsten.
 
-
-
 #### List metadata formats
 
 https://oai-pmh.riksarkivet.se/OAI?verb=ListMetadataFormats
@@ -51,7 +49,7 @@ t.ex.
 
 https://oai-pmh.riksarkivet.se/OAI/SE_ULA?verb=ListIdentifiers
 
-Svaret listar alla identifierare för poster i datasetet. Tjänsten stöder inte filtrering på posternas tidsstämplar med query-parametrarna **from** och **until**. Tidsstämplarna finns dock med i svaret så system som anropar **ListIdentifiers** kan göra motsvarande filtrering.
+Svaret listar alla identifierare för poster i datasetet. Tjänsten stöder på posternas tidsstämplar med query-parametrarna **from** och **until**.
 
 Notera att datasetets id måste anges i adressen (/SE_ULA i exemplet).
 
