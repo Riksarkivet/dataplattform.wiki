@@ -51,7 +51,7 @@ https://oai-pmh.riksarkivet.se/OAI/SE_ULA?verb=ListIdentifiers
 
 Svaret listar alla identifierare för poster i datasetet. Tjänsten stöder på posternas tidsstämplar med query-parametrarna **from** och **until**.
 
-Notera att datasetets id måste anges i adressen (/SE_ULA i exemplet).
+Notera att datasetets id **måste** anges i adressen (/SE_ULA i exemplet).
 
 #### List records
 
