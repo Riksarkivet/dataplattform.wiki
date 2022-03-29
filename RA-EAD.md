@@ -39,7 +39,7 @@ Referenskoden är egentligen **SE/ULA/10012/A I/1**, mellanslaget försvinner i 
       ...
     </did>
   
-## Omfång
+### Omfång
       
     <physdesc encodinganalog="3.4.4">
       <extent unit="Kartor">1</extent>
@@ -69,7 +69,7 @@ Referenskodens två första element anger arkivinstitution. I exemplet är det *
       <name authfilenumber="SE/902002">Lokal upphovsman KARTIA (KrA) - Getkant, Friedrich</name>
     </origination>
         
-## Allmän anmärkning
+### Allmän anmärkning
         
     <scopecontent encodinganalog="summary">
       <p>Med ortregister.</p>
