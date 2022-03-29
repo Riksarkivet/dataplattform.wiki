@@ -14,7 +14,7 @@ Utöver dessa ingår följande i IIIF-standarden
 
 Det finns för närvarande ingen tidplan för att implementera de senare i Riksarkivets IIIF-tjänst.
 
-Riksarkivets tjänst [Sök i arkiven](https://sok.riksarkivet.se/) använder IIIF Image och IIIF Presentation, t.ex. [uppslag ur Bergshammars vapenbok](https://sok.riksarkivet.se/bildvisning/R0001216_00005#?c=&m=&s=&cv=4&xywh=-533%2C0%2C4333%2C2574). I och med användningen av IIIF-APIerna kan bilderna visas i andra bildvisningstjänster, t.ex. [Universal Viewer exempel](https://universalviewer.io/uv.html?manifest=https://lbiiif.riksarkivet.se/arkis!R0001216/manifest#?c=0&m=0&s=0&cv=0&xywh=-577%2C-137%2C4657%2C2739). IIIF Image ger möjlighet att zooma och panorera bilderna, IIIF Presentation ger bläddring mellan relaterade bilder och presentation av metadata med hjälp av bildvisaren [Universal Viewer](https://universalviewer.io/). 
+Riksarkivets tjänst [Sök i arkiven](https://sok.riksarkivet.se/) använder IIIF Image och IIIF Presentation, t.ex. [uppslag ur Bergshammars vapenbok](https://sok.riksarkivet.se/bildvisning/R0001216_00005#?c=&m=&s=&cv=4&xywh=-533%2C0%2C4333%2C2574). IIIF Image ger möjlighet att zooma och panorera bilderna, IIIF Presentation ger bläddring mellan relaterade bilder och presentation av metadata med hjälp av bildvisaren [Universal Viewer](https://universalviewer.io/). I och med användningen av IIIF-APIerna kan bilderna visas i andra bildvisningstjänster, t.ex. [Universal Viewer exempel](https://universalviewer.io/uv.html?manifest=https://lbiiif.riksarkivet.se/arkis!R0001216/manifest#?c=0&m=0&s=0&cv=0&xywh=-577%2C-137%2C4657%2C2739). 
 
 
 ## IIIF Image
@@ -37,7 +37,7 @@ Alla anrop använder HTTP GET.
 
 Svaret för alla IIIF Image-anrop har **content-type: image/jpeg**. Felaktiga anrop ger statuskod:
 
-* **400 BadRequest**, delaktiga parametrar
+* **400 BadRequest**, felaktiga parametrar
 * **403 Forbidden**, bilden saknar rättighstemärkning
 * **404 Not Found**, bilden saknas
 * **429 Too many requests**, klienten har överskridit *rate limit*, headers X-RateLimit-xxx anger gränsen och tid när det går att upprepa anropet
@@ -53,7 +53,7 @@ Riksarkivet loggar användarens IP-adress för statistikändamål, se [användni
 * Riksarkivets statistik blir bättre om all IIIF Image-trafik från en extern tjänst loggas samlat under proxy-serverns IP-adress
 * Utvecklaren av den externa tjänsten kan sätta upp egen statistikhantering med hjälp av loggning i proxy-servern
 
-En reverse proxy kan sättas upp med t.ex. [Apache HTTP Server](https://httpd.apache.org/) eller [NGINX](https://www.nginx.com/).
+En reverse proxy kan sättas upp med t.ex. [Apache HTTP Server](https://httpd.apache.org/) eller [Nginx](https://www.nginx.com/).
 
 **Exempel:** [reverse proxy med Apache HTTP Server](Proxy-httpd)
 
@@ -110,11 +110,11 @@ http://lbiiif.riksarkivet.se/arkis!C0002787_00008/300,300,100,100/max/0/default.
 
 #### "Size" / Skalning
 
-Skala på bredd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/300,/0/default.jpg
+Skala på fast bredd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/300,/0/default.jpg
 
-Skala på höjd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/,500/0/default.jpg
+Skala på fast höjd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/,500/0/default.jpg
 
-Skala på bredd samt höjd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/500,300/0/default.jpg
+Skala på fast bredd och höjd (ändrar bildens proportioner): http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/500,300/0/default.jpg
 
 #### Rotation
 
@@ -124,66 +124,50 @@ Rotation 90 grader medurs: https://lbiiif.riksarkivet.se/arkis!C0002787_00030/fu
 
 Rotation 90 grader medurs och speglad: https://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/max/!90/default.jpg
 
-
 ## IIIF Presentation
 
 Presentation-APIet servar *resurser* som gör det möjligt att presentera bilder och audiovisuella media (ljud och film) med tillhörande metadata i en klienttillämpning (webbsida, app, etc.) Det finns två typer av resurser på den yttersta nivån:
 
-* Manifest, som innehåller referenser till bilder/audiovisuella filer och metadata
+* Manifest, som innehåller referenser till bilder/audiovisuella (ljud, video) filer och metadata till dessa
 * Collection, som innehåller referenser till underliggande Collections och Manifest för en hierarkisk gruppering
 
-Svaren (response) är [JSON-LD-dokument](https://json-ld.org/), dvs [RDF](https://www.w3.org/RDF/)-modeller, serialiserade i JSON-format, se ett exempel här: https://iiif.io/api/presentation/3.0/#b-example-manifest-response. 
-Det finns flera visningstillämpningar för IIIF-manifest, t.ex.
+### Anrop (request)
 
-* [Universal Viewer](https://universalviewer.io/)
-* [Mirador](https://projectmirador.org/)
-
-### Anrop (request) 
-
-Alla anrop använder **HTTP GET**.
+Alla anrop använder HTTP GET.
 
 Presentation-APIet har en enkel URL-syntax.
 
-### Manifest
+#### Manifest
 
 https://lbiiif.riksarkivet.se/{identifierare}/manifest
 
-### Collection
+#### Collection
 
-Riksarkivet tillhandahåller en Collection-struktur för att externa klienter skall kunna bläddra sig fram till manifesten.
+Riksarkivet tillhandahåller en Collection-struktur för att externa klienter skall kunna bläddra fram till manifesten.
 
-https://lbiiif.riksarkivet.se/collection/riksarkivet
+Toppnivå-collection: https://lbiiif.riksarkivet.se/collection/riksarkivet
 
 Collection på toppnivån innehåller referenser till följande parallella sorteringar/hierarkier:
 
-<details>
-  <summary><strong>Ämnesområde</strong> - https://lbiiif.riksarkivet.se/collection/amnesomrade</summary>
-  <dl>
-    <dt>Brott och straff</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/brott-och-straff</dd>
-    <dt>Emigration</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/emigration</dd>
-    <dt>Fastigheter och gårdar</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/fastigheter-och-gardar</dd>
-    <dt>Fotografier</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/fotografier</dd>
-    <dt>Gästgiveri och skjutsväsen</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/gastgiveri-och-skjutsvasen</dd>
-    <dt>Heraldik</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/heraldik</dd>
-    <dt>Idrott</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/idrott</dd>
-    <dt>Kartor och ritningar</dt>
-    <dd>https://lbiiif.riksarkivet.se/collection/kartor-och-ritningar</dd>
-  </dl>
-</details>
-<hr>
-
-<details>
-  <summary><strong>Tid</strong> - https://lbiiif.riksarkivet.se/collection/tid</summary>
-</details>
+* Ämnesområde: https://lbiiif.riksarkivet.se/collection/amnesomrade (motsvarar [söktjänstens ämnesområden](https://sok.riksarkivet.se/amnesomrade))
+* Tid: https://lbiiif.riksarkivet.se/collection/tid (indelat i århundrade/årtionde/år)
 
 Fler sorteringar tillkommer efter hand, t.ex. **Ort**.
+
+### Svar (response)
+
+Svaret för alla IIIF Presentation-anrop har **content-type: application/json**. Felaktiga anrop ger statuskod:
+
+* **400 BadRequest**, felaktig parameter (identifierare)
+* **403 Forbidden**, resursen saknar rättighstemärkning eller är inte tillgänglig via API av andra skäl
+* **404 Not Found**, resursen saknas
+* **429 Too many requests**, klienten har överskridit *rate limit*, headers X-RateLimit-xxx anger gränsen och tid när det går att upprepa anropet
+
+Svaren (response) är [JSON-LD-dokument](https://json-ld.org/), dvs [RDF](https://www.w3.org/RDF/)-modeller, serialiserade i JSON-format, se ett exempel här: https://iiif.io/api/presentation/3.0/#b-example-manifest-response. 
+Det finns flera visningstillämpningar för IIIF-manifest med öppen källkod, t.ex.
+
+* [Universal Viewer](https://universalviewer.io/)
+* [Mirador](https://projectmirador.org/)
 
 #### Interna referenser
 
