@@ -39,7 +39,7 @@ I APE:s EAD redovisas rättighetsmärkning med en Creative Commons-URI i element
 
     <otherfindaid encodinganalog="3.4.5">
       <p>
-        <extref xlink:href="https://sok-acc.riksarkivet.se/arkiv/4MgUgjX9rH6cxG02H087k3">Post i NAD</extref>
+        <extref xlink:href="https://sok.riksarkivet.se/arkiv/4MgUgjX9rH6cxG02H087k3">Post i NAD</extref>
       </p>
     </otherfindaid>
   
