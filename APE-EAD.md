@@ -2,7 +2,7 @@
 
 # Arkivenheter i APE:s EAD-format
 
-APE:s EAD-format har samma grundläggande struktur som [Riksarkivets EAD](RA-EAD.md), denna sida tar främst upp skillnaderna.
+APE:s EAD-format har samma grundläggande struktur som [Riksarkivets EAD](RA-EAD), denna sida tar främst upp skillnaderna.
 
 ## Volym
 
