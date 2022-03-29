@@ -39,7 +39,7 @@ The reference is actually **SE/ULA/10012/A I/1**, but the blank is omitted in th
       ...
     </did>
   
-## Extent
+### Extent
       
     <physdesc encodinganalog="3.4.4">
       <extent unit="Kartor">1</extent>
@@ -69,7 +69,7 @@ The two first elements of the reference code denotes the archival institution. I
       <name authfilenumber="SE/902002">Lokal upphovsman KARTIA (KrA) - Getkant, Friedrich</name>
     </origination>
         
-## General note
+### General note
         
     <scopecontent encodinganalog="summary">
       <p>Med ortregister.</p>
