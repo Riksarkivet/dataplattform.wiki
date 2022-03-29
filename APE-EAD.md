@@ -1,3 +1,5 @@
+[English version](APE-EAD-english-version)
+
 # Arkivenheter i APE:s EAD-format
 
 APE:s EAD-format har samma grundläggande struktur som [Riksarkivets EAD](RA-EAD.md), denna sida tar främst upp skillnaderna.
