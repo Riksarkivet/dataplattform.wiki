@@ -54,4 +54,4 @@ APE:s EAD innehåller en länk till posten i söktjänsten.
       <dao xlink:role="SERVICE" xlink:href="https://lbiiif.riksarkivet.se" xlink:title="service" xlink:arcrole="https://iiif.io/api/image/3/level1.json" />
     </did>
         
-Bildvisningslänkar förekommer i APE:s EAD men inte i Riksarkivets EAD.
+Länkar till söktjänstens bildvisning, IIIF-manifest och IIIF-tränst förekommer i APE:s EAD men inte i Riksarkivets EAD. Notera att länk till IIIF-manifest finns med endast om bildern har en explicit rättighetsmärkning.
