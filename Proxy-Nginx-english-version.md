@@ -26,4 +26,4 @@ There is a pre-configured instance of Nginx in Docker/Docker-compose in this rep
 
 https://github.com/Riksarkivet/dataplattform/tree/main/docs/examples/iiif_reverse_proxy/nginx
 
-_NB: this is a minimal configuration, not a conmplete web server setup._
+_NB: this is a minimal configuration, not a complete web server setup._
