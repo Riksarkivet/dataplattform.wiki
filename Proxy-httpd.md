@@ -1,3 +1,5 @@
+[English version](Proxy-httpd-english-version)
+
 # Exempel: reverse proxy med Apache HTTP Server
 
 ## Konfiguration
