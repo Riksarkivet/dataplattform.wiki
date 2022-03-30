@@ -28,8 +28,8 @@ LoadModule ssl_module modules/mod_ssl.so
 ```
 ## Docker-container
 
-Det finns en färdig konfiguration av Apache HTTP Server i Docker/Docker-compose i detta repo i
+There is a pre-configured instance of Apache HTTP Server in Docker/Docker-compose in this repo at
 
 https://github.com/Riksarkivet/dataplattform/tree/main/docs/examples/iiif_reverse_proxy/httpd
 
-_Observera att det är en minimal konfiguration, inte en komplett web server-setup._
+_NB: this is a minimal configuration, not a complete web server setup._
