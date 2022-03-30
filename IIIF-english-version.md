@@ -176,33 +176,37 @@ The content and structure of presentation resources are described in [the Presen
 
 ## CORS
 
-IIIF-tjänsten skickar inte automatiskt response header
+The IIIF service does not automatically set the response header
 
     Access-Control-Allow-Origin: *
 
-då detta inte fungerar med lösningar i Riksarkivets söktjänst. En API-klient som behöver CORS-stöd kan skicka med request header
+as this does not work with the National Archives search service. An API client which needs the CORS header can include the request header
 
     Origin: https://domain.tld
 
-och få tillbaka response header 
+and get the response header 
 
     Access-Control-Allow-Origin: https://domain.tld
 
-Med en egen reverse proxy mot IIIF-tjänsten går det också att sätta response header
+Using a reverse proxy for the IIIF service, a default response header can be configured:
 
     Access-Control-Allow-Origin: https://domain.tld
 
-för alla anrop. Se [reverse proxy med Apache HTTP Server](Proxy-httpd) och [reverse proxy med Nginx](Proxy-Nginx) för exempel på hur konfigurationen kan se ut.
+or
 
-## Rättigheter
+    Access-Control-Allow-Origin: *
 
-IIIF Presentation- och IIIF Image-APIerna ger tillgång till data som berör öppet (ej sekretessbelagt) arkivmaterial som är äldre än 110 år.
+for all proxied responses. See [reverse proxy using Apache HTTP Server](Proxy-httpd) and [reverse proxy using Nginx](Proxy-Nginx) for examples of configuration.
 
-IIIF Presentation manifest och IIIF Image är tillgängliga för bildmaterial som har explicit rättighetsmärkning. Tilldelning av rättighetsmärkning är ett pågående arbete.
+## Rights
 
-## Hitta bild-id från arkivenhet/pid
+The IIIF Presentation and IIIF Image APIs give access to data for open (not confidential) archival content which is older 110 years.
 
-Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc.) har en persistent identifierar (pid) som kan användas för att länka till arkivenhetens presentation i söktjänsten, t.ex. 2Yz2ClKdn2VMeUXQcoZOO6 som med https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 länkar till volymen SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, Filip Orliks ukrainska konstitution. Volymen har bilder, för att hitta bild-id kan man hämta data om volymen som en IIIF Collection med https://lbiiif.riksarkivet.se/collection/arkiv/2Yz2ClKdn2VMeUXQcoZOO6
+IIIF Presentation manifests and IIIF Image are available for media with explicit license statements. Setting license statements is a work in progress.
+
+## Find image id from archival record/pid
+
+Archival records on all levels (fonds, series, volume, photo, map/drawing etc.) have a persistent identifier (pid) which can be used to construct a link to the archival record's presentation in the searh service. For example: 2Yz2ClKdn2VMeUXQcoZOO6 can be used for an URL https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 which links to the presentation of the volume SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, the ukrainian constitution of Pylyp Orlyk. This volume is digitized, to find the URI of the IIIF Manifest, you can read the volume as a IIIF Collection with https://lbiiif.riksarkivet.se/collection/arkiv/2Yz2ClKdn2VMeUXQcoZOO6:
 
 ````
 {
@@ -234,6 +238,6 @@ Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc
 }
 ````
 
-Under "items" finns URI till bildernas IIIF-manifest.
+The URI of the IIIF Manifest is found under **"items"**.
 
 [Kodexempel (Python)](Kodexempel-manifest)
