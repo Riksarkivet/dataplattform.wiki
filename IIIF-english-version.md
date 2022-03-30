@@ -240,4 +240,4 @@ Archival records on all levels (fonds, series, volume, photo, map/drawing etc.) 
 
 The URI of the IIIF Manifest is found under **"items"**.
 
-[Kodexempel (Python)](Kodexempel-manifest)
+[Code example (Python)](Kodexempel-manifest)
