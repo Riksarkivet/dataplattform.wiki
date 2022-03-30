@@ -54,9 +54,9 @@ The National Archives log the users' IP address for statistics use, se the [term
 
 A reverse proxy can be set up with e.. [Apache HTTP Server](https://httpd.apache.org/) or [Nginx](https://www.nginx.com/).
 
-**Example:** [reverse proxy using Apache HTTP Server](Proxy-httpd)
+**Example:** [reverse proxy using Apache HTTP Server](Proxy-httpd-english-version)
 
-**Example:** [reverse proxy using Nginx](Proxy-Nginx)
+**Example:** [reverse proxy using Nginx](Proxy-Nginx-english-version)
 
 ### Version 3.0
 
