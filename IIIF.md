@@ -203,7 +203,7 @@ IIIF Presentation manifest och IIIF Image är tillgängliga för bildmaterial so
 
 ## Hitta bild-id från arkivenhet/pid
 
-Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc.) har en persistent identifierar (pid) som kan användas för att länka till arkivenhetens presentation i söktjänsten, t.ex. 2Yz2ClKdn2VMeUXQcoZOO6 som med https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 länkar till volymen SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, Filip Orliks ukrainska konstitution. Volymen har bilder, för att hitta bild-id kan man hämta data om volymen som en IIIF Collection med https://lbiiif.riksarkivet.se/collection/arkiv/2Yz2ClKdn2VMeUXQcoZOO6
+Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc.) har en persistent identifierar (pid) som kan användas för att länka till arkivenhetens presentation i söktjänsten. Till exempel: **2Yz2ClKdn2VMeUXQcoZOO6 **kan användas till en URL https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 som länkar till presentation i söktjänsten av volymen SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, Filip Orliks ukrainska konstitution. Volymen är digitiserad, för att hitta IIIF-manifestets URI kan man hämta data om volymen som en IIIF Collection med https://lbiiif.riksarkivet.se/collection/arkiv/2Yz2ClKdn2VMeUXQcoZOO6
 
 ````
 {
@@ -235,6 +235,6 @@ Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc
 }
 ````
 
-Under "items" finns URI till bildernas IIIF-manifest.
+URI till bildernas IIIF-manifest finns under **"items"**.
 
 [Kodexempel (Python)](Kodexempel-manifest)
