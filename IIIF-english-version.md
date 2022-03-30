@@ -206,7 +206,7 @@ IIIF Presentation manifests and IIIF Image are available for media with explicit
 
 ## Find image id from archival record/pid
 
-Archival records on all levels (fonds, series, volume, photo, map/drawing etc.) have a persistent identifier (pid) which can be used to construct a link to the archival record's presentation in the searh service. For example: **2Yz2ClKdn2VMeUXQcoZOO6 **can be used for an URL https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 which links to the presentation of the volume SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, the ukrainian constitution of Pylyp Orlyk. This volume is digitized, to find the URI of the IIIF Manifest, you can read the volume as a IIIF Collection with https://lbiiif.riksarkivet.se/collection/arkiv/2Yz2ClKdn2VMeUXQcoZOO6:
+Archival records on all levels (fonds, series, volume, photo, map/drawing etc.) have a persistent identifier (pid) which can be used to construct a link to the archival record's presentation in the searh service. For example: **2Yz2ClKdn2VMeUXQcoZOO6** can be used for an URL https://sok.riksarkivet.se/arkiv/2Yz2ClKdn2VMeUXQcoZOO6 which links to the presentation of the volume SE/RA/2113/2113.2/1, [Diplomatica Muscovitica Cosacica] 1654-1721, the ukrainian constitution of Pylyp Orlyk. This volume is digitized, to find the URI of the IIIF Manifest, you can read the volume as a IIIF Collection with https://lbiiif.riksarkivet.se/collection/arkiv/2Yz2ClKdn2VMeUXQcoZOO6:
 
 ````
 {
