@@ -1,3 +1,5 @@
+[English version](Proxy-Nginx-english-version)
+
 # Exempel: reverse proxy med Nginx
 
 ## Konfiguration
