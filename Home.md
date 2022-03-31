@@ -15,4 +15,4 @@ Open Archives Initiative - Protocol for Metadata Harvesting
 International Image Interoperability Framework
 
 ----
-## [Användarvillkor](https://sok.riksarkivet.se/om-soktjansten?infosida=anvandningsvillkor-API)
+## [Användarvillkor](https://sok.riksarkivet.se/om-soktjansten?infosida=anvandarvillkor-API)
