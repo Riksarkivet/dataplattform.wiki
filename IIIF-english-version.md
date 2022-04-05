@@ -147,7 +147,7 @@ Top level collection: https://lbiiif.riksarkivet.se/collection/riksarkivet
 
 The top level Collection contains references to the following parallell sortings/hierarchies:
 
-* Topics: https://lbiiif.riksarkivet.se/collection/amnesomrade (corresponds to [search service topics](https://sok.riksarkivet.se/amnesomrade))
+* Topics: https://lbiiif.riksarkivet.se/collection/amnesomraden (corresponds to [search service topics](https://sok.riksarkivet.se/amnesomrade))
 * Time: https://lbiiif.riksarkivet.se/collection/tid (divided into century/decade/year)
 
 More sortings will be added, e.g. ****
