@@ -149,7 +149,7 @@ Toppnivå-collection: https://lbiiif.riksarkivet.se/collection/riksarkivet
 
 Collection på toppnivån innehåller referenser till följande parallella sorteringar/hierarkier:
 
-* Ämnesområde: https://lbiiif.riksarkivet.se/collection/amnesomrade (motsvarar [söktjänstens ämnesområden](https://sok.riksarkivet.se/amnesomrade))
+* Ämnesområde: https://lbiiif.riksarkivet.se/collection/amnesomraden (motsvarar [söktjänstens ämnesområden](https://sok.riksarkivet.se/amnesomrade))
 * Tid: https://lbiiif.riksarkivet.se/collection/tid (indelat i århundrade/årtionde/år)
 
 Fler sorteringar tillkommer efter hand, t.ex. **Ort**.
