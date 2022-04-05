@@ -78,7 +78,7 @@ Note that if the identifier contains blank spaces " ", these must be UR encoded 
 
 Example:
 
-https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE/ULA/10012/A+1&metadataPrefix=oai_ape_ead
+https://oai-pmh.riksarkivet.se/OAI?verb=GetRecord&identifier=SE/ULA/10012/A+I&metadataPrefix=oai_ape_ead
 
 The response contains complete data for a singe record in the specified data format (apeEad or RA-EAD). [EAD (Encoded Archival Description)](https://www.loc.gov/ead/) is a standard XML format for exchanging archival information. The National Archives OAI-PMH service can, as described above, deliver data in two different EAD based formats.
 
