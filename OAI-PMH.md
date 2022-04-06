@@ -86,3 +86,7 @@ Beskrivning av EAD-data för arkivenheter:
 
 * [Riksarkivets EAD](RA-EAD)
 * [APE-EAD](APE-EAD)
+
+## Archives Portal Europe
+
+The National Archives provide archive metadata to [Archives Portal Europe](https://www.archivesportaleurope.net/) by the OAI-PMH service. This metadata is available for [searching](https://www.archivesportaleurope.net/search), together with metadata from a large number of other european archive institutions. All data in APE is provided with a [CC0 license](http://creativecommons.org/publicdomain/zero/1.0/). APE also provides a [REST API](http://wiki.archivesportaleurope.net/index.php/APE_API_documentation). Note that this API requires an API key.
