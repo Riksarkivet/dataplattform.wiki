@@ -1,5 +1,12 @@
 [Swedish version](Exempel)
 
+# OAI-PMH
+
+[Simple Python examples](/Riksarkivet/dataplattform/tree/main/docs/examples/oai-pmh) of how to read data from the OAI-PMH responses' EAD XML.
+
+* [Fetch data and extract persistent id from reference code](/Riksarkivet/dataplattform/blob/main/docs/examples/oai-pmh/refcode_to_pid.py)
+* [Read archive metadata into a Python dict](/Riksarkivet/dataplattform/blob/main/docs/examples/oai-pmh/read_archive.py)
+
 # IIIF
 
 ## Reverse proxy
