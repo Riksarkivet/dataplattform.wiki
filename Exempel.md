@@ -24,4 +24,8 @@ Med proxy-exemplen följer en [enkel webapp](IIIF-Collection-browser) för att b
 
 ## IIIF Presentation, bildnedladdning
 
-Enkelt exempel i Python för att [ladda ned alla bilder för en arkivenhet](/Riksarkivet/dataplattform/blob/main/docs/examples/iiif_download/download.py)
+Enkelt exempel i Python för att [ladda ned alla bilder för en arkivenhet](/Riksarkivet/dataplattform/blob/main/docs/examples/iiif_download/download.py). Användning:
+
+`$ python download.py {pid}`
+
+där {pid} är persistent id för arkivenheten (arkiv, serie, volym etc), t.ex. sLN5hfyxweZJUG018W43t3 (för [Kronans fästningsfängelses arkiv, serien Liggare och register](https://sok.riksarkivet.se/arkiv/sLN5hfyxweZJUG018W43t3))
