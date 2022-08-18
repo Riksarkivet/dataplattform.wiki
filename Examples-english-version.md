@@ -21,3 +21,7 @@ _Note that the examples provide minimal configuration, not a complete web server
 ## IIIF Presentation, Collection browser
 
 The proxy examples include a [basic web app](IIIF-Collection-browser-english-version) to browse the IIIF Collection tree and display images, as an example of how to use the IIIF Presentation API.
+
+## IIIF Presentation, image download
+
+[Download all images for an archival unit](IIIF-download-english-version)
