@@ -24,4 +24,8 @@ The proxy examples include a [basic web app](IIIF-Collection-browser-english-ver
 
 ## IIIF Presentation, image download
 
-[Download all images for an archival unit](IIIF-download-english-version)
+Simple example in Python to [download all images for an archival unit](/Riksarkivet/dataplattform/blob/main/docs/examples/iiif_download/download.py). Usage:
+
+`$ python download.py {pid}`
+
+where {pid} is the persistent id of the archival unit (archive, series, volume etc), e.g. sLN5hfyxweZJUG018W43t3 (for [Kronans fästningsfängelses arkiv, the series Liggare och register](https://sok.riksarkivet.se/arkiv/sLN5hfyxweZJUG018W43t3))
