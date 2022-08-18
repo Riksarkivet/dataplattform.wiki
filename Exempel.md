@@ -24,4 +24,4 @@ Med proxy-exemplen följer en [enkel webapp](IIIF-Collection-browser) för att b
 
 ## IIIF Presentation, bildnedladdning
 
-[Ladda ned alla bilder för en arkivenhet](IIIF-download)
+Enkelt exempel i Python för att [ladda ned alla bilder för en arkivenhet](/Riksarkivet/dataplattform/blob/main/docs/examples/iiif_download/download.py)
