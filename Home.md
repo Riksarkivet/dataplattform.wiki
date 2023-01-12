@@ -1,4 +1,4 @@
-[English version](Home-english-version)
+[[English version|Home-english-version]]
 
 # Riksarkivet dataplattform
 
@@ -6,15 +6,15 @@ Dataplattformen är en samling tjänster och APIer som gör Riksarkivets publika
 
 ## API-dokumentation
 
-### [OAI-PMH](OAI-PMH)
+### [[OAI-PMH|OAI-PMH]]
 
 Open Archives Initiative - Protocol for Metadata Harvesting
 
-### [IIIF](IIIF)
+### [[IIIF|IIIF]]
 
 International Image Interoperability Framework
 
-### [Exempel](Exempel)
+### [[Exempel|Exempel]]
 
 Kodexempel för OAI-PMH och IIIF.
 
