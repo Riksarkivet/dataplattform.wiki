@@ -1,4 +1,4 @@
-[Swedish version](Proxy-Nginx)
+[[Swedish version|Proxy-Nginx]]
 
 # Example: reverse proxy using Nginx
 
