@@ -1,4 +1,4 @@
-[English version](APE-EAD-english-version)
+[[English version|APE-EAD-english-version]]
 
 # Arkivenheter i APE:s EAD-format
 
