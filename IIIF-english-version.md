@@ -1,4 +1,4 @@
-[Swedish version](IIIF)
+[[Swedish version|IIIF]]
 
 The National Archives publish publiclly available digitized archival items using IIIF (International Image Interoperability Framework). IIIF is a collection of protocols for the management and publishing of digital media, primarily images, but also video and sound. The National Archives IIIF service supports 
 
@@ -54,9 +54,9 @@ The National Archives log the users' IP address for statistics use, se the [term
 
 A reverse proxy can be set up with e.. [Apache HTTP Server](https://httpd.apache.org/) or [Nginx](https://www.nginx.com/).
 
-**Example:** [reverse proxy using Apache HTTP Server](Proxy-httpd-english-version)
+**Example:** [[reverse proxy using Apache HTTP Server|Proxy-httpd-english-version]]
 
-**Example:** [reverse proxy using Nginx](Proxy-Nginx-english-version)
+**Example:** [[reverse proxy using Nginx|Proxy-Nginx-english-version]]
 
 ### Version 3.0
 
@@ -196,7 +196,7 @@ or
 
     Access-Control-Allow-Origin: *
 
-for all proxied responses. See [reverse proxy using Apache HTTP Server](Proxy-httpd) and [reverse proxy using Nginx](Proxy-Nginx) for examples of configuration.
+for all proxied responses. See [[reverse proxy using Apache HTTP Server|Proxy-httpd]] and [[reverse proxy using Nginx|Proxy-Nginx]] for examples of configuration.
 
 ## Rights
 
@@ -240,4 +240,4 @@ Archival records on all levels (fonds, series, volume, photo, map/drawing etc.) 
 
 The URI of the IIIF Manifest is found under **"items"**.
 
-[Code example (Python)](Kodexempel-manifest-english-version)
+[[Code example (Python)|Kodexempel-manifest-english-version]]
