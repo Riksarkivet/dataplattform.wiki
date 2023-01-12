@@ -1,8 +1,8 @@
-[Swedish version](APE-EAD)
+[[Swedish version|APE-EAD]]
 
 # Archive records in APE EAD format
 
-The APE EAD format has the the same basic structure as [National Archives EAD](RA-EAD-english-version), this page primarily addresses the differences.
+The APE EAD format has the the same basic structure as [[National Archives EAD|RA-EAD-english-version]], this page primarily addresses the differences.
 
 ## Volume
 
