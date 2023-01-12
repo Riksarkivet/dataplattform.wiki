@@ -1,4 +1,4 @@
-[English version](IIIF-english-version)
+[[English version|IIIF-english-version]]
 
 Riksarkivet tillgängliggör publika digitiserade arkivhandlingar via IIIF (International Image Interoperability Framework). IIIF innehåller en serie protokoll för hantering och publicering av digitala media, primärt bilder men också video och ljud. Riksarkivet stöder 
 
@@ -55,9 +55,9 @@ Riksarkivet loggar användarens IP-adress för statistikändamål, se [användni
 
 En reverse proxy kan sättas upp med t.ex. [Apache HTTP Server](https://httpd.apache.org/) eller [Nginx](https://www.nginx.com/).
 
-**Exempel:** [reverse proxy med Apache HTTP Server](Proxy-httpd)
+**Exempel:** [[reverse proxy med Apache HTTP Server|Proxy-httpd]]
 
-**Exempel:** [reverse proxy med Nginx](Proxy-Nginx)
+**Exempel:** [[reverse proxy med Nginx|Proxy-Nginx]]
 
 ### Version 3.0
 
@@ -193,7 +193,7 @@ Med en egen reverse proxy mot IIIF-tjänsten går det också att sätta response
 
     Access-Control-Allow-Origin: https://domain.tld
 
-för alla anrop. Se [reverse proxy med Apache HTTP Server](Proxy-httpd) och [reverse proxy med Nginx](Proxy-Nginx) för exempel på hur konfigurationen kan se ut.
+för alla anrop. Se [[reverse proxy med Apache HTTP Server|Proxy-httpd]] och [[reverse proxy med Nginx|Proxy-Nginx]] för exempel på hur konfigurationen kan se ut.
 
 ## Rättigheter
 
@@ -237,4 +237,4 @@ Arkivenheter på alla nivåer (arkiv, serie, volym, fotografi, karta/ritning etc
 
 URI till bildernas IIIF-manifest finns under **"items"**.
 
-[Kodexempel (Python)](Kodexempel-manifest)
+[[Kodexempel (Python)|Kodexempel-manifest]]
