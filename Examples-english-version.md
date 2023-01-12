@@ -1,4 +1,4 @@
-[Swedish version](Exempel)
+[[Swedish version|Exempel]]
 
 # OAI-PMH
 
@@ -15,12 +15,12 @@ Using a reverse proxy for the IIIF service has several advantages. Primarily, lo
 
 _Note that the examples provide minimal configuration, not a complete web server seup._
 
-* [IIIF reverse proxy (Apache HTTP Server)](Proxy-httpd-english-version)
-* [IIIF reverse proxy (Nginx)](Proxy-nginx-english-version)
+* [[IIIF reverse proxy (Apache HTTP Server)|Proxy-httpd-english-version]]
+* [[IIIF reverse proxy (Nginx)|Proxy-nginx-english-version]]
 
 ## IIIF Presentation, Collection browser
 
-The proxy examples include a [basic web app](IIIF-Collection-browser-english-version) to browse the IIIF Collection tree and display images, as an example of how to use the IIIF Presentation API.
+The proxy examples include a [[basic web app|IIIF-Collection-browser-english-version]] to browse the IIIF Collection tree and display images, as an example of how to use the IIIF Presentation API.
 
 ## IIIF Presentation, image download
 
