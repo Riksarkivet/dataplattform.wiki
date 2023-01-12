@@ -1,4 +1,4 @@
-[Swedish version](Proxy-httpd)
+[[Swedish version|Proxy-httpd]]
 
 # Example: reverse proxy using Apache HTTP Server
 
