@@ -1,4 +1,4 @@
-[Swedish version](OAI-PMH)
+[[Swedish version|OAI-PMH]]
 
 The National Archives publish data to [Archives Portal Europe](https://www.archivesportaleurope.net/sv) via [OAI-PMH](https://www.openarchives.org/pmh/). OAI-PMH is a standard protocol for *metadata harvesting*, i.e. collection of metadata from different sources. OAI-PMH uses HTTP for request and response, with the response in XML format (content-type: text/xml).
 
@@ -84,8 +84,8 @@ The response contains complete data for a singe record in the specified data for
 
 Description of EAD data for archival records:
 
-* [National Archives EAD](RA-EAD-english-version)
-* [APE-EAD](APE-EAD-english-version)
+* [[National Archives EAD|RA-EAD-english-version]]
+* [[APE-EAD|APE-EAD-english-version]]
 
 ## Archives Portal Europe
 
