@@ -1,4 +1,4 @@
-[English version](OAI-PMH-english-version)
+[[English version|OAI-PMH-english-version]]
 
 Riksarkivet publicerar data till [Archives Portal Europe](https://www.archivesportaleurope.net/sv) via [OAI-PMH](https://www.openarchives.org/pmh/). OAI-PMH är ett standardprotokoll för *metadata harvesting*, dvs hämtning av metadata från olika källor. OAI-PMH använder HTTP för request och response, där response har XML-format (content-type: text/xml).
 
@@ -84,8 +84,8 @@ Svaret innehåller fullständiga data för en post i angivet dataformat (apeEAD 
 
 Beskrivning av EAD-data för arkivenheter:
 
-* [Riksarkivets EAD](RA-EAD)
-* [APE-EAD](APE-EAD)
+* [[Riksarkivets EAD|RA-EAD]]
+* [[APE-EAD|APE-EAD]]
 
 ## Archives Portal Europe
 
