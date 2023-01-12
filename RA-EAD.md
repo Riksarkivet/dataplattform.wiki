@@ -1,4 +1,4 @@
-[English version](RA-EAD-english-version)
+[[English version|RA-EAD-english-version]]
 
 # Arkivenheter i Riksarkivets EAD-format
 
