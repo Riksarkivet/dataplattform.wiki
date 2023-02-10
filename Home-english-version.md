@@ -20,7 +20,7 @@ Code examples, for OAI-PMH and IIIF
 
 ## Use cases
 
-[[What are the Barional Archives APIs used for?|Use-cases-en]]
+[[What are the National Archives APIs used for?|Use-cases-en]]
 
 ----
 ## [Terms of service](https://sok.riksarkivet.se/om-soktjansten?infosida=anvandningsvillkor-API)
