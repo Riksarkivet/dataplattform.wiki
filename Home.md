@@ -18,5 +18,9 @@ International Image Interoperability Framework
 
 Kodexempel för OAI-PMH och IIIF.
 
+## Användning
+
+[[Vad används Riksarkivets APIer till?|Use-cases]]
+
 ----
 ## [Användarvillkor](https://sok.riksarkivet.se/om-soktjansten?infosida=anvandarvillkor-API)
