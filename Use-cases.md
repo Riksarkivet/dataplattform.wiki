@@ -1,5 +1,7 @@
 # Användning
 
+[[English version|Use-cases-en]]
+
 ## IIIF
 
 ### Riksarkivet
