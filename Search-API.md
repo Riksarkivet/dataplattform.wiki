@@ -1,0 +1,1 @@
+[[Swedish version|Sök-API]]
