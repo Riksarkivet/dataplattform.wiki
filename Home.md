@@ -14,6 +14,10 @@ Open Archives Initiative - Protocol for Metadata Harvesting
 
 International Image Interoperability Framework
 
+### [[Sök-API|Sök-API]]
+
+REST-API för fritextsökning med facetterad filtrering.
+
 ### [[Exempel|Exempel]]
 
 Kodexempel för OAI-PMH och IIIF.
