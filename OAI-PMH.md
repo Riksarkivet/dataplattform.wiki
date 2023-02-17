@@ -90,3 +90,7 @@ Beskrivning av EAD-data för arkivenheter:
 ## Archives Portal Europe
 
 Riksarkivet levererar arkiv-metadata till [Archives Portal Europe](https://www.archivesportaleurope.net/) med OAI-PMH-tjänsten. Dessa metadata är tillgängliga för [sökning](https://www.archivesportaleurope.net/search), tillsammans med metadata från ett stort antal europeiska arkivinstitutioner. Alla data i APE är tillgängliga under [CC0-licens](http://creativecommons.org/publicdomain/zero/1.0/). APE tillhandahåller också ett [REST-API](http://wiki.archivesportaleurope.net/index.php/APE_API_documentation). Observera att detta API kräver en API-nyckel.
+
+## Datauttag för nedladdning
+
+Riksarkivet använder OAI-PMH-tjänsten för att generera en [nedladdningsbar datamängd med publikt tillgängliga arkivmetadata](https://riksarkivet.se/psidata/arkivmetadata). Avsikten är att uppdatera detta datauttag årligen.
