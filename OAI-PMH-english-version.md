@@ -90,3 +90,7 @@ Description of EAD data for archival records:
 ## Archives Portal Europe
 
 The National Archives provide archive metadata to [Archives Portal Europe](https://www.archivesportaleurope.net/) by the OAI-PMH service. This metadata is available for [searching](https://www.archivesportaleurope.net/search), together with metadata from a large number of other european archive institutions. All data in APE is provided with a [CC0 license](http://creativecommons.org/publicdomain/zero/1.0/). APE also provides a [REST API](http://wiki.archivesportaleurope.net/index.php/APE_API_documentation). Note that this API requires an API key.
+
+## Data extract for download
+
+The National Archives use the OAI-PMH service to generate [a dataset with publicly available archive metadata for download](https://riksarkivet.se/psidata/arkivmetadata). The intention is to update the dataset yearly.
