@@ -18,6 +18,10 @@ International Image Interoperability Framework
 
 REST-API för fritextsökning med facetterad filtrering.
 
+### [[Länkade data|Länkade data]]
+
+RDF-representation av enskilda poster.
+
 ### [[Exempel|Exempel]]
 
 Kodexempel för OAI-PMH och IIIF.
