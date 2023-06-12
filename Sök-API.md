@@ -20,17 +20,25 @@ Begränsningar i version 0.9:
 
 Metod som returnerar versionsnummer på sök-APIet.
 
-`
 http://data.riksarkivet.se/api/version
-
+```
 {
     "apiVersion": "0.9.0.1"
 }
-`
-
+```
 ## status
 
+Metod som returnerar driftstatus för APIet. För närvarande är det bara en platshållare.
+
+http://data.riksarkivet.se/api/status
+```
+{
+    "operationalStatus": "ok"
+}
+```
 ## records
+
+[[Metod för själva sökningen|Sök-API /records]].
 
 # Länkade data
 
