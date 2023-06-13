@@ -9,6 +9,7 @@ Begränsningar i version 0.9:
   * Auktoriteter (personer och organisationer)
   * Topografier (platser och administrativ indelning)
 * RDF-presentationen är inte fullständig
+* RDF-resurser för begrepp mm saknas
 
 # API-specifikation
 
