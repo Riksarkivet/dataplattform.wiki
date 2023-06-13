@@ -39,7 +39,7 @@ http://data.riksarkivet.se/api/status
 ```
 ## records
 
-[[Metod för själva sökningen|Sök-API /records]].
+[[Metod för själva sökningen|Sök-API records]].
 
 # Länkade data
 
