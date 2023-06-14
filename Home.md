@@ -30,5 +30,9 @@ Kodexempel för OAI-PMH och IIIF.
 
 [[Vad används Riksarkivets APIer till?|Use-cases]]
 
+## Begrepp och förkortningar
+
+[[Begrepp och förkortningar]] som förekommer i dokumentationen.
+
 ----
 ## [Användarvillkor](https://sok.riksarkivet.se/om-soktjansten?infosida=anvandarvillkor-API)
