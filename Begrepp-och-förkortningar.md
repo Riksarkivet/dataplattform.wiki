@@ -2,7 +2,35 @@
 
 # Begrepp
 
-# Arkivenhet
+## Arkivenhet
+
+En **arkivenhet** är ett arkivdataobjekt i Riksarkivets centrala arkivdatabas. **Arkivenhet** är ett samlingsbegrepp för olika objekt på olika aggregeringsnivå, som beskrivs av arkivenenheternas typ.
+
+### Arkiv
+
+På översta nivån finns arkivenhetstypen **arkiv**, som avser ett helt arkiv eller ett delarkiv.
+
+### Serie
+
+En **serie** är en tematiskt eller tidsmässigt sammanhålen delmängd av materialet i ett arkiv. Serier kan innehålla underserier.
+
+### Volym
+
+En **volym** är en uppsättning handlingar som finns samlade i en inbunden bok, arkivkapsel eller annan förvaring. Handlingarna i en volym behöver inte höra samman. De enskilda handligarna i en volym finns normalt inte registrerade separat.
+
+### Dossier-akt
+
+En **dossier-akt** är en uppsättning handlingar som finns samlade, liket en volym. Alla handlingar i en dossier-akt hör samman. De enskilda handligarna i en dossier-akt finns normalt inte registrerade separat.
+
+### Dokument
+### Karta/ritning
+### Fotografi
+### Rörlig bild
+### Ljudupptagning
+### Mikrofilm
+### mm.
+
+Dessa är enstaka objekt som finns registrerade.
 
 # Förkortningar
 
