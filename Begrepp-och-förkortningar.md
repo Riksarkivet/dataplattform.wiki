@@ -32,6 +32,14 @@ En **dossier-akt** är en uppsättning handlingar som finns samlade, liket en vo
 
 Dessa är enstaka objekt som finns registrerade.
 
+## Auktoritet
+
+En person eller organisation (myndighet, företag, förening etc.) som kan vara knuten till ett arkiv.
+
+## Topografi
+
+En geografisk plats med en benämning.
+
 # Förkortningar
 
 |Förkortning|Förklaring|
