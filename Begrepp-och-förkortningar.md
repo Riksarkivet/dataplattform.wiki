@@ -45,3 +45,5 @@ En geografisk plats med en benämning.
 |Förkortning|Förklaring|
 |-----------|----------|
 |API|**Application Programming Interface**<br><br>Maskin till maskin-gränssnitt för IT-system|
+|IIIF|International Image Interoperability Framework|
+|OAI-PMH|Open Archives Interconnect - Protocol for Metadata Harvesting|
