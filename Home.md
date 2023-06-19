@@ -14,11 +14,11 @@ Open Archives Initiative - Protocol for Metadata Harvesting
 
 International Image Interoperability Framework
 
-### [[Sök-API|Sök-API]]
+### [[Sök-API, Betaversion|Sök-API]]
 
 REST-API för fritextsökning med facetterad filtrering.
 
-### [[Länkade data|Länkade data]]
+### [[Länkade data, Betaversion|Länkade data]]
 
 RDF-representation av enskilda poster.
 
