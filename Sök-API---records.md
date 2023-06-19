@@ -51,7 +51,7 @@ Villkorsparametrarna kan kombineras.
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
 |ObjectType|Objekttyp, informationsslag|RecordSet (arkivenhet, samling)<br>Record (arkivenhet, enskild)<br>Agent (auktoritet)<br>Topography (topografi)|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
-|Place|Plats, lokalisering|Namn på plats, kan vara hierarkiskt uppbyggt t.ex. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge län/Karlshamns kommun/Asarums församling|
+|Place|Plats, lokalisering|Namn på plats, kan vara hierarkiskt uppbyggt t.ex. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge län/Karlshamns%20kommun/Asarums%20församling|
 
 Övriga facetter är specifika (eller har specifik värdeuppsättning) per objekttyp.
 
