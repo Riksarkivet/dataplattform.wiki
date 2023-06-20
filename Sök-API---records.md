@@ -50,7 +50,7 @@ Villkorsparametrarna kan kombineras.
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
-|ObjectType|Objekttyp, informationsslag|RecordSet (arkivenhet, samling)<br>Record (arkivenhet, enskild)<br>Agent (auktoritet)<br>Topography (topografi)|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
+|ObjectType|Objekttyp, informationsslag|<ul><li>RecordSet (arkivenhet, samling)</li><li>Record (arkivenhet, enskild)</li><li>Agent (auktoritet)</li><li>Topography (topografi)</li></ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
 |Place|Plats, lokalisering|Namn på plats, kan vara hierarkiskt uppbyggt t.ex. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge%20län/Karlshamns%20kommun/Asarums%20församling|
 
 Övriga facetter är specifika (eller har specifik värdeuppsättning) per objekttyp.
@@ -59,32 +59,32 @@ Villkorsparametrarna kan kombineras.
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
-|Type|Arkivenhetstyp|Fonds (Arkiv)<br>Series (Serie)|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:RecordSet;Type:Series|
+|Type|Arkivenhetstyp|<ul><li>Fonds (Arkiv)</li><li>Series (Serie)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:RecordSet;Type:Series|
 
 #### Arkivenheter, Record
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
-|Type|Arkivenhetstyp|Volume (Volym)<br>Dossier (Dossier-akt)<br>Photography (Fotografi)<br>MapDrawing (Karta/ritning)<br>MotionPicture (Rörlig bild)<br>SoundRecording (Ljudupptagning)<br>DigitalImage (ADB-upptagning (bildfil))<br>DigitalFile (ADB-upptagning (fil))<br>DigitalMedium (Databörare för ADB)<br>DigitalImageCopy (Bildfileskopia)<br>Microfilm (Mikrofilm)<br>MicrofilmCopy (Mikrofilmskopia)<br>SearchUtility (Sökhjälpmedel)<br>Component (Komponent)|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:MapDrawing|
+|Type|Arkivenhetstyp|<ul><li>Volume (Volym)</li><li>Dossier (Dossier-akt)</li><li>Photography (Fotografi)</li><li>MapDrawing (Karta/ritning)</li><li>MotionPicture (Rörlig bild)</li><li>SoundRecording (Ljudupptagning)</li><li>DigitalImage (ADB-upptagning (bildfil))</li><li>DigitalFile (ADB-upptagning (fil))</li><li>DigitalMedium (Databärare för ADB)</li><li>DigitalImageCopy (Bildfileskopia)</li><li>Microfilm (Mikrofilm)</li><li>MicrofilmCopy (Mikrofilmskopia)</li><li>SearchUtility (Sökhjälpmedel)</li><li>Component (Komponent)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:MapDrawing|
 
 #### Arkivenheter, RecordSet och Record
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
 |ArchivalInstitution|Arkivinstitution (förvarande arkiv)|Namn på arkivinstitution, t.ex. *Riksarkivet i Stockholm/Täby*, *Arkivenheten, Region Värmland*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;ArchivalInstitution:Riksarkivet%20i%20Täby,%20Krigsarkivet|
-|Provenance|Auktoritetstyp för arkivbildare (upphov)|GovernmentAuthority (Statlig myndighet)<br>MunicipalAuthority (Kommunal myndighet)<br>Company (Företag)<br>Association (Förening)<br>Village (By)<br>Homestead (Gård)<br>Person (Familj/släkt)<br>Other (Övriga)<br>Unspecified (Ej fastställd)|
+|Provenance|Auktoritetskategori för arkivbildare (upphov)|<ul><li>GovernmentAuthority (Statlig myndighet)</li><li>MunicipalAuthority (Kommunal myndighet)</li><li>Company (Företag)</li><li>Association (Förening)</li><li>Village (By)</li><li>Homestead (Gård)</li><li>Person (Familj/släkt)</li><li>Other (Övriga)</li><li>Unspecified (Ej fastställd)</li></ul>|
 
 #### Auktoriteter
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
-|Type|Auktoritetstyp|FormerGovernmentAuthority (Myndighet (upphörd))<br>GovernmentAuthority (Myndighet)<br>ArchivalInstitution (Arkivinstitution)<br>FormerGovernmentAuthorityUnitArkivinstitution (Enhet inom myndighet (upphörd))<br>GovernmentAuthorityUnit (Enhet inom myndighet)<br>Depot (Depå)<br>FormerOrganization (Organisation (upphörd))<br>Organization (Organisation)<br>FormerOrganizationUnit (Organisatorisk enhet (upphörd))<br>OrganizationUnit (Organisatorisk enhet)<br>Person (Person)<br>UnidentifiedPerson (Person (oident.))<br>Family (Familj)<br>SystemAuthority (Systemauktoritet)<br>Congress (Kongress)FormerPublicContractor (Organ med offentligt uppdrag (upphört))<br>PublicContractor (Organ med offentligt uppdrag)|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Agent;Type:Family|
+|Type|Auktoritetstyp|<ul><li>FormerGovernmentAuthority (Myndighet (upphörd))</li><li>GovernmentAuthority (Myndighet)</li><li>ArchivalInstitution (Arkivinstitution)</li><li>FormerGovernmentAuthorityUnitArkivinstitution (Enhet inom myndighet (upphörd))</li><li>GovernmentAuthorityUnit (Enhet inom myndighet)</li><li>Depot (Depå)</li><li>FormerOrganization (Organisation (upphörd))</li><li>Organization (Organisation)</li><li>FormerOrganizationUnit (Organisatorisk enhet (upphörd))</li><li>OrganizationUnit (Organisatorisk enhet)<br>Person (Person)</li><li>UnidentifiedPerson (Person (oident.))</li><li>Family (Familj)</li><li>SystemAuthority (Systemauktoritet)</li><li>Congress (Kongress)</li><li>FormerPublicContractor (Organ med offentligt uppdrag (upphört))</li><li>PublicContractor (Organ med offentligt uppdrag)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Agent;Type:Family|
 
 #### Topografier
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
-|Type|Topografityp|Country (Land)<br>County (Län)<br>Bailiwick (Fögderi / stad)<br>Parish (Socken / församling)<br>Municipality (Kommun)<br>Diocese (Stift)<br>Decanate (Kontrakt)<br>Pastorship (Pastorat)<br>CourtOfAppeal (Hovrätt)<br>Jurisdiction (Domsaga / rådhusrätt)<br>Hundred (Härad / stad / skeppslag)<br>DistrictCourt (Tingsrätt)<br>MilitaryDivision (Militär indelning)<br>Province (Landskap)<br>AncientProvince (Folkland)<br>SettlementUnit (Bebyggelseenhet)<br>ParishPart (Sockendel / skate)|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
+|Type|Topografityp|<ul><li>Country (Land)</li><li>County (Län)</li><li>Bailiwick (Fögderi / stad)</li><li>Parish (Socken / församling)</li><li>Municipality (Kommun)</li><li>Diocese (Stift)</li><li>Decanate (Kontrakt)</li><li>Pastorship (Pastorat)</li><li>CourtOfAppeal (Hovrätt)</li><li>Jurisdiction (Domsaga / rådhusrätt)</li><li>Hundred (Härad / stad / skeppslag)</li><li>DistrictCourt (Tingsrätt)</li><li>MilitaryDivision (Militär indelning)</li><li>Province (Landskap)</li><li>AncientProvince (Folkland)</li><li>SettlementUnit (Bebyggelseenhet)<br>ParishPart (Sockendel / skate)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
 
 # Sökresultat
 
