@@ -173,6 +173,7 @@ JSON-objekt med följande element:
 |id|Postens persistenta id (text), ser lite olika ut för olika objekttyper<br><br><ul><li>Arkivenheter - Base 62-enkodad UUID, t.ex. **63zworBzgX0hO3dzp9XkbC**</li><li>Auktoriteter - Base 62-enkodad UUID, t.ex. **iptBxAgXqn6ULG2G9x3yT1**</li><li>Topografier - databas-id, numeriskt, upp till 9 siffror, t.ex. **569**</li></ul>|
 |objectType|Objekttyp<br><br><ul><li>RecordSet - arkivenhet, samling</li><li>Record - arkivenhet, enskild</li><li>Agent - auktoritet</li><li>Topography - plats</li></ul>|
 |type|Detaljerad typ, inom respektive objekttyp (text)|
+|caption|Namn/titel (text)|
 |metadata|JSON-objekt med metadata om posten, exakt uppsättning element skiljer mellan objekttyperna|
 |_links|JSON-objekt med länkar till olika representationer av posten<br><br><ul><li>self - postens länkade data-URI</li><li>html - webbsida för posten</li><li>rdf/xml - RDF, serialiserad som RDF/XML</li><li>json-ld - RDF, serialiserad som JSON-LD</li><li>ead/ra - EAD-XML, Riksarkivets EAD 2002-schema (endast arkivenheter)</li><li>ead/ape - EAD-XML, Archives Portal Europes schema (endast arkivenheter)</li><li>image - URI till IIIF-manifest (om det finns tillgängligt)</li></ul>|
 
@@ -187,41 +188,59 @@ JSON-objekt med följande element:
 |provenance|Arkivbildare, ursprung, array med JSON-objekt, samma struktur som hierarchy|
 |archivalInstitution|Arkivinstiution, förvarande arkiv, array med JSON-objekt, samma struktur som hierarchy|
 |date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal, t.ex. *"1951 - November 1. Stockholm - Södermanland 1."*|
+|note|Anmärkning (text)|
 
 ```
-"metadata": {
-"referenceCode": "SE/RA/1209/01/1/30/5578",
-"hierarchy": [
-{
-"caption": "Finansdepartementet/Budgetdepartementet",
-"uri": ["http://data.riksarkivet.se/archive/dYINeBUQrH6d0002H087k3"](http://data.riksarkivet.se/archive/dYINeBUQrH6d0002H087k3)
-},
-{
-"caption": "Finansdepartementet. Huvudarkivet",
-"uri": ["http://data.riksarkivet.se/archive/doINeBUQrH6d0002H087k3"](http://data.riksarkivet.se/archive/doINeBUQrH6d0002H087k3)
-},
-{
-"caption": "Huvudarkiv",
-"uri": ["http://data.riksarkivet.se/archive/2SRdhLyUkI1PY4mZNXY1D0"](http://data.riksarkivet.se/archive/2SRdhLyUkI1PY4mZNXY1D0)
-},
-{
-"caption": "EIa Konseljakter",
-"uri": ["http://data.riksarkivet.se/archive/1ziJGUpj9YBLoOBQauZhP7"](http://data.riksarkivet.se/archive/1ziJGUpj9YBLoOBQauZhP7)
-}
-],
-"provenance": [
-{
-"caption": "Finansdepartementet",
-"uri": ["http://data.riksarkivet.se/agent/VlaTA8hDrH646m3GjpvwY3"](http://data.riksarkivet.se/agent/VlaTA8hDrH646m3GjpvwY3),
-"date": "1840 - "
-}
-],
-"archivalInstitution": [
-{
-"caption": "Riksarkivet i Stockholm/Täby",
-"uri": ["http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9"](http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9)
-}
-],
-"date": "1951 - November 1. Stockholm - Södermanland 1."
-},
+   ...
+   "metadata": {
+      "referenceCode": "SE/RA/1209/01/1/30/5578",
+      "hierarchy": [
+         {
+            "caption": "Finansdepartementet/Budgetdepartementet",
+            "uri": "http://data.riksarkivet.se/archive/dYINeBUQrH6d0002H087k3"
+         },
+         {
+            "caption": "Finansdepartementet. Huvudarkivet",
+            "uri": "http://data.riksarkivet.se/archive/doINeBUQrH6d0002H087k3"
+         },
+         {
+            "caption": "Huvudarkiv",
+            "uri": "http://data.riksarkivet.se/archive/2SRdhLyUkI1PY4mZNXY1D0"
+         },
+         {
+            "caption": "EIa Konseljakter",
+            "uri": "http://data.riksarkivet.se/archive/1ziJGUpj9YBLoOBQauZhP7"
+         }
+      ],
+      "provenance": [
+         {
+            "caption": "Finansdepartementet",
+            "uri": "http://data.riksarkivet.se/agent/VlaTA8hDrH646m3GjpvwY3"
+            "date": "1840 - "
+         }
+      ],
+      "archivalInstitution": [
+         {
+            "caption": "Riksarkivet i Stockholm/Täby",
+            "uri": "http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9"
+         }
+      ],
+      "date": "1951 - November 1. Stockholm - Södermanland 1."
+   },
+   ...
 ```
+
+#### Auktoriteter
+
+|Element|Beskrivning|
+|-------|-----------|
+|referenceCode|Referenskod, människoläsbar identitet (text)|
+|date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal|
+
+#### Topografier
+
+|Element|Beskrivning|
+|-------|-----------|
+|referenceCode|Referenskod, människoläsbar identitet (text)|
+|partOf|Närmast överordnade topografier, array med JSON-objekt, samma struktur som hierarchy för arkivenheter|
+|date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal|
