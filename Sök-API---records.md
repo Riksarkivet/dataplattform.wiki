@@ -88,3 +88,140 @@ Villkorsparametrarna kan kombineras.
 
 # Sökresultat
 
+Sökresultatet är ett JSON-objekt med fyra beståndsdelar.
+
+## Header
+
+Header-sektionen består av fyra element direkt i toppen av resultatobjektet:
+
+|Element|Beskrivning|
+|-------|-----------|
+|totalHits|Totalt antal träffar i sökningen|
+|hits|Antal träffar på den här pagineringssidan av sökningen|
+|offset|Position i pagineringen av sökningen, som antal resultatposter, inte sidnummer, så innebär t.ex. **hits=100**, **offset=200** att sökresultatet listar post 201-300 i det totala resultatet|
+
+```
+{
+   "totalHits": 1912668,
+   "hits": 100,
+   "offset": 0,
+   ...
+```
+
+## Facetter
+
+Facetter för filtrering av sökresultatet finns i en array under elementet **facets**.
+
+```
+   ...
+   "facets": [
+      ...
+   ],
+   ...
+```
+Varje facett är ett objekt med följande element:
+
+|Element|Beskrivning|
+|-------|-----------|
+|name|Facettnamn:<ul><li>ObjectType</li><li>Type</li><li>ArchivalInstitution</li><li>Provenance</li><li>Place</li></ul>|
+|values|En array med facettvärden|
+
+### Facettvärde
+
+JSON-objekt med följande element:
+
+|Element|Beskrivning|
+|-------|-----------|
+|value|Värde (text)|
+|hits|Antal träffar som har det värdet i facettfältet (heltal)|
+|url|URL till sök-API för att göra samma sökning, med filtrering på aktuellt facettvärde<br>T.ex. https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType%3ARecord%3BType%3AVolume&offset=0&max=100&sort=relevance<br>OBS! URL-encoding|
+|subFacets (finns inte alltid)|Lista med underfacetter, dvs filtrering specifik för det överordnade facettvärdet, underfacetter har samma struktur som facettvärden, se nedan|
+
+```
+   "facets": [
+      ...,
+      {
+         "name": "Provenance",
+         "values": [
+            {
+               "value": "GovernmentAuthority",
+               "hits": 1474491,
+               "url": "https://data.riksarkivet.se/api/records?text=stockholm&facet=Provenance%3AGovernmentAuthority&offset=0&max=100&sort=relevance"
+            },
+            {
+               "value": "Other",
+               "hits": 127972,
+               "url": "https://data.riksarkivet.se/api/records?text=stockholm&facet=Provenance%3AOther&offset=0&max=100&sort=relevance"
+            },
+            ...
+         ]
+       },
+       ...
+   ]
+```
+
+## Resultatlista
+
+Själva resultatlistan finns som en array under elementet **items**. 
+
+### Resultatpost
+
+JSON-objekt med följande element:
+
+|Element|Beskrivning|
+|-------|-----------|
+|id|Postens persistenta id (text), ser lite olika ut för olika objekttyper<br><br><ul><li>Arkivenheter - Base 62-enkodad UUID, t.ex. **63zworBzgX0hO3dzp9XkbC**</li><li>Auktoriteter - Base 62-enkodad UUID, t.ex. **iptBxAgXqn6ULG2G9x3yT1**</li><li>Topografier - databas-id, numeriskt, upp till 9 siffror, t.ex. **569**</li></ul>|
+|objectType|Objekttyp<br><br><ul><li>RecordSet - arkivenhet, samling</li><li>Record - arkivenhet, enskild</li><li>Agent - auktoritet</li><li>Topography - plats</li></ul>|
+|type|Detaljerad typ, inom respektive objekttyp (text)|
+|metadata|JSON-objekt med metadata om posten, exakt uppsättning element skiljer mellan objekttyperna|
+|_links|JSON-objekt med länkar till olika representationer av posten<br><br><ul><li>self - postens länkade data-URI</li><li>html - webbsida för posten</li><li>rdf/xml - RDF, serialiserad som RDF/XML</li><li>json-ld - RDF, serialiserad som JSON-LD</li><li>ead/ra - EAD-XML, Riksarkivets EAD 2002-schema (endast arkivenheter)</li><li>ead/ape - EAD-XML, Archives Portal Europes schema (endast arkivenheter)</li><li>image - URI till IIIF-manifest (om det finns tillgängligt)</li></ul>|
+
+### Metadata
+
+#### Arkivenheter
+
+|Element|Beskrivning|
+|-------|-----------|
+|referenceCode|Referenskod, människoläsbar arkividentitet (text)|
+|hierarchy|Arkivenhetens hierarki, arkiv/underarkiv/serie/underserie/..., array med JSON-objekt<br><br><ul><li>uri - arkivenhetens länkade data-URI</li><li>caption - arkivenhetens namn/titel</li><li>date - datering</li></ul>|
+|provenance|Arkivbildare, ursprung, array med JSON-objekt, samma struktur som hierarchy|
+|archivalInstitution|Arkivinstiution, förvarande arkiv, array med JSON-objekt, samma struktur som hierarchy|
+|date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal, t.ex. *"1951 - November 1. Stockholm - Södermanland 1."*|
+
+```
+"metadata": {
+"referenceCode": "SE/RA/1209/01/1/30/5578",
+"hierarchy": [
+{
+"caption": "Finansdepartementet/Budgetdepartementet",
+"uri": ["http://data.riksarkivet.se/archive/dYINeBUQrH6d0002H087k3"](http://data.riksarkivet.se/archive/dYINeBUQrH6d0002H087k3)
+},
+{
+"caption": "Finansdepartementet. Huvudarkivet",
+"uri": ["http://data.riksarkivet.se/archive/doINeBUQrH6d0002H087k3"](http://data.riksarkivet.se/archive/doINeBUQrH6d0002H087k3)
+},
+{
+"caption": "Huvudarkiv",
+"uri": ["http://data.riksarkivet.se/archive/2SRdhLyUkI1PY4mZNXY1D0"](http://data.riksarkivet.se/archive/2SRdhLyUkI1PY4mZNXY1D0)
+},
+{
+"caption": "EIa Konseljakter",
+"uri": ["http://data.riksarkivet.se/archive/1ziJGUpj9YBLoOBQauZhP7"](http://data.riksarkivet.se/archive/1ziJGUpj9YBLoOBQauZhP7)
+}
+],
+"provenance": [
+{
+"caption": "Finansdepartementet",
+"uri": ["http://data.riksarkivet.se/agent/VlaTA8hDrH646m3GjpvwY3"](http://data.riksarkivet.se/agent/VlaTA8hDrH646m3GjpvwY3),
+"date": "1840 - "
+}
+],
+"archivalInstitution": [
+{
+"caption": "Riksarkivet i Stockholm/Täby",
+"uri": ["http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9"](http://data.riksarkivet.se/agent/nyzaW7QeDCHdbK0a2Umzd9)
+}
+],
+"date": "1951 - November 1. Stockholm - Södermanland 1."
+},
+```
