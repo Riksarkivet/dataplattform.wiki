@@ -244,3 +244,21 @@ JSON-objekt med följande element:
 |referenceCode|Referenskod, människoläsbar identitet (text)|
 |partOf|Närmast överordnade topografier, array med JSON-objekt, samma struktur som hierarchy för arkivenheter|
 |date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal|
+
+## Länkar
+
+Länkar för sökresultatet som helhet finns i ett JSON-objekt under elementet **_links**.
+
+|Element|Beskrivning|
+|-------|-----------|
+|self|URL till den aktuella sökningen|
+|next|URL till nästa sida i pagineringen (ny offset = offset + max)|
+|previous|URL till föregående sida i pagineringen (ny offset = offset - max)|
+
+```
+   _links": {
+      "self": "https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography&offset=100&max=100&sort=relevance",
+      "next": "https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography&offset=200&max=100&sort=relevance",
+      "previous": "https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography&offset=0&max=100&sort=relevance"
+   }
+```
