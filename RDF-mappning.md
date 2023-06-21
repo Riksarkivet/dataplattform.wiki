@@ -6,7 +6,7 @@ RDF-resurserna har en http-URI på domänen **data.riksarkivet.se** som persiste
 
 |Informationsslag|URI-mönster|Exempel|
 |----------------|-----------|-------|
-|Arkivenhet|http://data.riksarkivet.se/archive/<pid>|http://data.riksarkivet.se/archive/4mZWR0rz2Y3SmsduZ8aHI4|
+|Arkivenhet|http://data.riksarkivet.se/archive/{pid}|http://data.riksarkivet.se/archive/4mZWR0rz2Y3SmsduZ8aHI4|
 
 # Content negotiation
 
