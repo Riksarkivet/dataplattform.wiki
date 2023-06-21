@@ -1,3 +1,5 @@
+[[English version|Search-API records-en]]
+
 Sök-API:ets huvudmetod, för sökning och filtrering.
 
 ```
