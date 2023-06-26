@@ -7,6 +7,12 @@ RDF-resurserna har en http-URI på domänen **data.riksarkivet.se** som persiste
 |Informationsslag|URI-mönster|Exempel|
 |----------------|-----------|-------|
 |Arkivenhet|http://data.riksarkivet.se/archive/{pid}|http://data.riksarkivet.se/archive/4mZWR0rz2Y3SmsduZ8aHI4|
+|Auktoritet|http://data.riksarkivet.se/agent/{pid}|http://data.riksarkivet.se/agent/onOUA8hDrH646m3GjpvwY3|
+|Topografi|http://data.riksarkivet.se/tora/{pid}|http://data.riksarkivet.se/tora/178003000|
+|Termer|http://data.riksarkivet.se/concept/{egenskapstyp}/{egenskapsvärde}|http://data.riksarkivet.se/concept/Extent/Width|
+|Termer, topografi|https://data.riksarkivet.se/tora/namingprinciple/modern|https://data.riksarkivet.se/tora/{egenskapstyp}/{egenskapsvärde}|
+|Schema, klasser topografi|http://data.riksarkivet.se/tora/schema/{klass}|https://data.riksarkivet.se/tora/schema/HistoricalSettlementUnit|
+|Schema, egenskapstyper topografi|http://data.riksarkivet.se/tora/schema/{egenskapstyp}|http://data.riksarkivet.se/tora/schema/modernParish|
 
 # Content negotiation
 
