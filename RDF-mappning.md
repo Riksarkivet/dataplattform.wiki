@@ -10,11 +10,19 @@ RDF-resurserna har en http-URI på domänen **data.riksarkivet.se** som persiste
 |Auktoritet|http://data.riksarkivet.se/agent/{pid}|http://data.riksarkivet.se/agent/onOUA8hDrH646m3GjpvwY3|
 |Topografi|http://data.riksarkivet.se/tora/{pid}|http://data.riksarkivet.se/tora/178003000|
 |Termer|http://data.riksarkivet.se/concept/{egenskapstyp}/{egenskapsvärde}|http://data.riksarkivet.se/concept/Extent/Width|
-|Termer, topografi|https://data.riksarkivet.se/tora/namingprinciple/modern|https://data.riksarkivet.se/tora/{egenskapstyp}/{egenskapsvärde}|
+|Termer, topografi|https://data.riksarkivet.se/tora/{egenskapstyp}/{egenskapsvärde}|https://data.riksarkivet.se/tora/namingprinciple/modern|
 |Schema, klasser topografi|http://data.riksarkivet.se/tora/schema/{klass}|https://data.riksarkivet.se/tora/schema/HistoricalSettlementUnit|
 |Schema, egenskapstyper topografi|http://data.riksarkivet.se/tora/schema/{egenskapstyp}|http://data.riksarkivet.se/tora/schema/modernParish|
 
 # Content negotiation
+
+Hanteringen av URIer och HTTP-anrop utgår från [rekommendationen Cool URIs](https://www.w3.org/TR/cooluris/). URIerna http://data.riksarkivet.se/... ger en redirect beroende på Accept-header i GET-anropet:
+
+|Accept|Redirect till|Resultat|Exempel|
+|------|-------------|--------|-------|
+|**text/html** (default, används också när Accept-header saknas)|https://sok.riksarkivet.se/{objekttyp}/{pid}|Webbsida, presentation i söktjänsten|GET http://data.riksarkivet.se/archive/497YFecRrH6d0G02H087k3 -> https://sok.riksarkivet.se/arkiv/497YFecRrH6d0G02H087k3|
+|application/rdf+xml|https://data.riksarkivet.se/{objekttyp}/{pid}.rdfxml|RDF-representation, serialiserad som RDF/XML|GET http://data.riksarkivet.se/archive/497YFecRrH6d0G02H087k3 Accept: application/rdf+xml -> https://data.riksarkivet.se/archive/497YFecRrH6d0G02H087k3.rdfxml|
+|application/ld+json|https://data.riksarkivet.se/{objekttyp}/{pid}.jsonld|RDF-representation, serialiserad som JSON-LD|GET http://data.riksarkivet.se/archive/497YFecRrH6d0G02H087k3 Accept: application/ld+json -> https://data.riksarkivet.se/archive/497YFecRrH6d0G02H087k3.jsonld|
 
 # Schema
 
