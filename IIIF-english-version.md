@@ -21,12 +21,12 @@ The National Archives service [Search the collections](https://sok.riksarkivet.s
 The Image API has methods for processing source images. The National Archives IIIF Service implements [compliance level 1](https://iiif.io/api/image/3.0/compliance/), supporting the methods which are not *italicized*:
 
 * Cropping (full, square, x/y/width/height, *percent x/y/width/height*) 
-* Scaling (max, width, width, width & height *width/height with upscaling*, *width/height with limit*)
+* Scaling (max, width, width, width & height, *width/height with upscaling*, *width/height with limit*)
 * Rotation (0, "rotationBy90s", *arbitrary angle*, mirroring)
 * Colour quality (original, *colour*, *greyscale*, *bitonal*)
 * Image format (jpeg, *png*, *tif*, *gif*, *pdf*, *jp2*, *webp*)
 
-The National Archives IIIF service also supports IIIF Image 2.0, e.g. for use in image viewers whcih do not support IIIF Image 3.0, like [Universal Viewer](https://universalviewer.io/).
+The National Archives IIIF service also supports IIIF Image 2.0, e.g. for use in image viewers which do not support IIIF Image 3.0, like [Universal Viewer](https://universalviewer.io/).
 
 ### Request
 
@@ -52,7 +52,7 @@ The National Archives log the users' IP address for statistics use, se the [term
 * The National Archives' statistics will be more accurate if all IIIF Image traffic from an external service is logged aggregated under the proxy server's IPadress
 * The developer of the external service can set up their own statistics using the logging in the proxy server
 
-A reverse proxy can be set up with e.. [Apache HTTP Server](https://httpd.apache.org/) or [Nginx](https://www.nginx.com/).
+A reverse proxy can be set up with eg. [Apache HTTP Server](https://httpd.apache.org/) or [Nginx](https://www.nginx.com/).
 
 **Example:** [[reverse proxy using Apache HTTP Server|Proxy-httpd-english-version]]
 
@@ -67,7 +67,7 @@ For a complete description of the URI syntax see [version 3.0](https://iiif.io/a
 
 | Parameter    | Description|
 | -------------| ------------- |
-| region       | Desired crop of the image: "*full*" eller "*x-start,y-start,bredd,höjd*"  |
+| region       | Desired crop of the image: "*full*" eller "*x-start,y-start,width,height*"  |
 | size         | Desired image size in pixels: "*max*", "*width, height*", "*width,*" or "*,height*"  |
 | rotation     | Desied rotation of the image: "*0*", "*!0*", "*90*", "*!90*", "*180*", "*!180*", "*270*" or "*!270*", where the number specifies the angle (in even 90 degrees intervals) and ! specifies mirroring |
 | colour model | The service supports "*default*" only |
@@ -80,7 +80,7 @@ För en fullständig beskrivning av URI-syntax se [version 2.0](https://iiif.io/
 
 | Parameter    | Beskrivning |
 | -------------| ------------- |
-| region       | Desired crop of the image: "*full*" or "*x-start,y-start,bredd,höjd*"  |
+| region       | Desired crop of the image: "*full*" or "*x-start,y-start,width,height*"  |
 | size         | Desired image size in pixelse: "*full*", "*width, height*", "*width,*" or "*,height*"  |
 | rotation     | Desired rotation of the image: "*0*", "*!0*", "*90*", "*!90*", "*180*", "*!180*", "*270*" or "*!270*", where the number specifies the angle (in even 90 degrees intervals) and ! specifies mirroring |
 | colour model | The service supports "*default*" only |
@@ -150,8 +150,7 @@ The top level Collection contains references to the following parallell sortings
 * Topics: https://lbiiif.riksarkivet.se/collection/amnesomraden (corresponds to [search service topics](https://sok.riksarkivet.se/amnesomrade))
 * Time: https://lbiiif.riksarkivet.se/collection/tid (divided into century/decade/year)
 
-More sortings will be added, e.g. ****
-Fler sorteringar tillkommer efter hand, t.ex. **Place**.
+More sortings will be added, e.g. **Place**.
 
 ### Response
 
