@@ -1,6 +1,6 @@
 Riksarkivet använder [RDF](https://www.w3.org/RDF/) som representation för enskilda poster, med serialisering i [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) och [JSON-LD](https://www.w3.org/TR/json-ld11/). Mappningen av data till RDF är ett pågående arbete som idag inte är komplett. 
 
-Sedan tidigare finns länkade data för topografier, specifikt äldre bebyggelseenheter (byar, gårdar), framtagna i [projektet TORA](https://riksarkivet.se/tora). TORA-resurserna finns lagrade externt i [EntryScape](https://tora.entryscape.net/tora/), som också har en webbtillämpning för sökning och presentation. 
+Sedan tidigare finns länkade data för topografier, specifikt äldre bebyggelseenheter (byar, gårdar), framtagna i [projektet TORA](https://riksarkivet.se/tora). TORA-resurserna finns lagrade externt i [EntryScape](https://tora.entryscape.net/tora/), som också har en webbtillämpning för sökning och presentation. RDF-representationen i EntryScape skiljer sig marginellt från övriga, t.ex. använder URIerna **https** i stället för **http**.
 
 # URIer
 
@@ -29,3 +29,7 @@ Hanteringen av URIer och HTTP-anrop utgår från [rekommendationen Cool URIs](ht
 # Schema
 
 Riksarkivet har inte tagit fram en egen ontologi. Data mappas till klasser och egenskaper från olika befintliga scheman när det finns god överensstämmelse. Dataelement som saknar direkt motsvarighet i etablerade scheman mappas till klasser och egenskaper i namespace http://data.riksarkivet.se/schema/ och http://data.riksarkivet.se/tora/.
+
+# Mappning
+
+[[RDF-mappning för arkivenheter|RDF arkivenheter]]
