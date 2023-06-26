@@ -9,9 +9,26 @@ Resurser för arkivenheter har två RDF-representationer, en enkel, huvudsaklige
 |skos|http://www.w3.org/2004/02/skos/core#|
 |dct|http://purl.org/dc/terms/|
 |rico|http://purl.org/dc/terms/|
+|ric-rst|https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#|
 
-# Typdeklaration
+# Typdeklaration och identifierare
 
 |RDF-egenskap|Värde|
 |------------|-----|
 |rdf:type|schema:ArchiveComponent<br>*och*<br>rico:RecordSet (arkiv och serie) *eller* rico:Record (övriga arkivenhetstyper)|
+|schema:additionalType|http://data.riksarkivet.se/concept/ArchiveUnitType/{arkivenhetstyp}|
+|rico:hasRecordSetType|ric-rst:Fonds (Arkiv) *eller* ric-rst:Series (Serie)|
+|rico:hasContentOfType|http://data.riksarkivet.se/concept/ArchiveUnitType/{arkivenhetstyp} (övriga arkivenhetstyper)|
+|schema:identifier|Referenskod (litteral)|
+|rico:hasOrHadIdentifier|URI till en separat underresurs http://data.riksarkivet.se/archive/{pid}#referenceCode :|
+|&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:Identifier|
+|&nbsp;&nbsp;&nbsp;rico:hasIdentifierType|&nbsp;&nbsp;&nbsp;http://data.riksarkivet.se/concept/IdentifierType/ReferenceCode|
+|&nbsp;&nbsp;&nbsp;rico:textualValue|&nbsp;&nbsp;&nbsp;Referenskod (litteral)|
+|rico:hasOrHadIdentifier|URI till en separat underresurs http://data.riksarkivet.se/archive/{pid}#extraId :|
+|&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:Identifier|
+|&nbsp;&nbsp;&nbsp;rico:hasIdentifierType|&nbsp;&nbsp;&nbsp;http://data.riksarkivet.se/concept/IdentifierType/ExtraId|
+|&nbsp;&nbsp;&nbsp;rico:textualValue|&nbsp;&nbsp;&nbsp;Extraid (litteral)|
+
+Det är värt att notera att arkivenhetstyperna **Volym** och **Dossier-akt** gäller samlingar av dokument och därför konceptuellt skulle kunna representeras som **rico:RecordSet**. De enskilda handlingarna i en volym eller dossier är dock normalt inte registrerade separat. När en volym eller dossier är digitiserad är bildbatchen med bilder på de enskilda handlingarna knuten till volymen eller dossieren. Instantieringar av arkivenheten (se nedan), både fysisk och digital, är mer logiskt kopplade till ett rico:Record än ett rico:RecordSet.
+
+# 
