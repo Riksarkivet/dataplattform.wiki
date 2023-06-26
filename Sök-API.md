@@ -45,4 +45,4 @@ http://data.riksarkivet.se/api/status
 
 Sökresultatlistan innehåller grundläggande data om sökträffarna. För fullständig information finns länkar till [RDF](https://www.w3.org/RDF/)-representation av posterna, serialiserad som [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) och [JSON-LD](https://www.w3.org/TR/json-ld11/).
 
-[[Beskrivning av RDF-mappning|RDF-mappning]]
+[[Beskrivning av RDF-representation|RDF-representation]]
