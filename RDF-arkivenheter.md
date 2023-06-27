@@ -60,3 +60,58 @@ Det är värt att notera att arkivenhetstyperna **Volym** och **Dossier-akt** g�
 |-- rdf:type|-- rico:RecordResourceHoldingRelation|
 |-- rico:recordResourceHoldingRelationHasTarget|-- URI till den aktuella arkivenheten|
 |-- rico:recordResourceHoldingRelationHasSource|-- URI till auktoritetspost för arkivinstitution|
+
+# Datering
+
+|RDF-egenskap|Värde|
+|------------|-----|
+|För varje datering:<br>dct:coverage<br>rico:isAssociatedWithDate|URI till en separat underresurs http://data.riksarkivet.se#date_01...|
+|-- rdf:type|-- dct:PeriodOfTime<br>-- rico:DateRange *eller* rico:SingleDate|
+|-- schema:additionalType|-- http://data.riksarkivet.se/concept/DateType/{typ av datering}|
+|-- schema:startDate|-- Startdatum (text)|
+|-- schema:endDate|-- Slutdatum (text)|
+|-- rico:textualValue|-- Startdatum *och/eller* slutdatum (text)|
+
+Notera att datumvärdena normalt är årtal, men kan innehålla annan text också, t.ex. **1800-tal**. Records in Context-mappningen är ganska ofullständig, då det inte finns ett uppenbart sätt att representera Riksarkivets dateringsinformation.
+
+# Instantieringar
+
+Records in Context-modellen omfattar information om ett arkivobjekts olika instansieringar, t.ex.
+
+* Originalhandlingen (analog)
+* Mikrofilmbild av originalhandlingen (analog)
+* Digitiserad (scannad) handling (digital)
+
+|RDF-egenskap|Värde|
+|------------|-----|
+|Om arkivenheten har ett fysiskt original:<br>rico:hasInstantiation|URI till en separat underresurs http://data.riksarkivet.se#instantiation_physical :|
+|-- rdf:type|-- rico:Instantiation|
+|-- rico:instantiationOf|-- URI till aktuell arkivenhet|
+|-- rico:hasRepresentationType|-- http://data.riksarkivet.se/concept/RicoRepresentationType/Analog|
+|-- För arkivenheter av typen **Karta/ritning** och **Fotografi** kan det finnas beskrivande egenskaper för originalet||
+|-- rico:hasCarrierType|-- http://data.riksarkivet.se/concept/Material/{typ av material}|
+|-- rico:hasProductionTechniqueType|-- http://data.riksarkivet.se/concept/MapDrawingTechnique/{typ av framställningsteknik}
+|-- Om arkivenheten har bredd:<br>-- rico:hasExtent|-- URI till en separat underresurs http://data.riksarkivet.se#extent_width :|
+|---- rdf:type|---- ricoInstantiationExtent|
+|---- rico:hasExtentType|---- http://data.riksarkivet.se/concept/Extent/Width|
+|---- rico:quantity|---- Bredd (text)|
+|-- Om arkivenheten har höjd:<br>-- rico:hasExtent|-- URI till en separat underresurs http://data.riksarkivet.se#extent_height :|
+|---- rdf:type|---- ricoInstantiationExtent|
+|---- rico:hasExtentType|---- http://data.riksarkivet.se/concept/Extent/Height|
+|---- rico:quantity|---- Höjd (text)|
+|-- Om arkivenheten har omslagsformat:<br>-- rico:hasExtent|-- URI till en separat underresurs http://data.riksarkivet.se#cover_format :|
+|---- rdf:type|---- ricoInstantiationExtent|
+|---- rico:hasExtentType|---- http://data.riksarkivet.se/concept/Extent/CoverFormat|
+|---- rico:quantity|---- Omslagsformat (text)|
+|Om arkivenheten har bild:<br>rico:hasInstantiation|URI till en separat underresurs http://data.riksarkivet.se#instantiation_01... :|
+|-- rdf:type|-- rico:Instantiation|
+|-- rico:instantiationOf|-- URI till aktuell arkivenhet|
+|-- rico:hasRepresentationType|-- http://data.riksarkivet.se/concept/RicoRepresentationType/Image|
+|schema:image|URI till IIIF-manifest|
+
+# Övrigt
+
+|RDF-egenskap|Värde|
+|------------|-----|
+|schema:name<br>rico:name|Namn/titel|
+|skos:note<br>rico:descriptiveNote|Allmän anmärkning|
