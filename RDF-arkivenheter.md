@@ -45,3 +45,18 @@ Det är värt att notera att arkivenhetstyperna **Volym** och **Dossier-akt** g�
 |&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:WholePartRelation|
 |&nbsp;&nbsp;&nbsp;rico:wholePartRelationHasSource|&nbsp;&nbsp;&nbsp;URI till aktuell arkivenhet|
 |&nbsp;&nbsp;&nbsp;För varje undeliggande arkivenhet:<br>&nbsp;&nbsp;&nbsp;rico:wholePartRelationHasTarget|&nbsp;&nbsp;&nbsp;URI till underliggande arkivenhet|
+
+# Auktoritetsrelationer
+
+|RDF-egenskap|Värde|
+|------------|-----|
+|För varje arkivbildare:<br>schema:creator|URI till auktoritetspost för arkivbildare<br>*eller*<br>arkivbildares namn (litteral)|
+|För varje arkivbildare:<br>rico:recordResourceOrInstantiationIsSourceOfProvenanceRelation|URI till en separat underresurs http://data.riksarkivet.se/archive/{pid}#provenance_01...|
+|&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:ProvenanceRelation|
+|&nbsp;&nbsp;&nbsp;rico:provenanceRelationHasSource|&nbsp;&nbsp;&nbsp;URI till den aktuella arkivenheten|
+|&nbsp;&nbsp;&nbsp;rico:provenanceRelationHasTarget|&nbsp;&nbsp;&nbsp;URI till auktoritetspost för arkivbildare|
+|schema:holdingArchive|URI till auktoritetspost för arkivinstitution|
+|rico:recordResourceOrInstantiationIsTargetOfRecordResourceHoldingRelation|URI till en separat underresurs http://data.riksarkivet.se/archive/{pid}#archivalInstitution :|
+|&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:RecordResourceHoldingRelation|
+|&nbsp;&nbsp;&nbsp;rico:recordResourceHoldingRelationHasTarget|&nbsp;&nbsp;&nbsp;URI till den aktuella arkivenheten|
+|&nbsp;&nbsp;&nbsp;rico:recordResourceHoldingRelationHasSource|&nbsp;&nbsp;&nbsp;URI till auktoritetspost för arkivinstitution|
