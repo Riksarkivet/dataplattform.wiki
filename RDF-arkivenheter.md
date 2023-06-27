@@ -31,4 +31,17 @@ Resurser för arkivenheter har två RDF-representationer, en enkel, huvudsaklige
 
 Det är värt att notera att arkivenhetstyperna **Volym** och **Dossier-akt** gäller samlingar av dokument och därför konceptuellt skulle kunna representeras som **rico:RecordSet**. De enskilda handlingarna i en volym eller dossier är dock normalt inte registrerade separat. När en volym eller dossier är digitiserad är bildbatchen med bilder på de enskilda handlingarna knuten till volymen eller dossieren. Instantieringar av arkivenheten (se nedan), både fysisk och digital, är mer logiskt kopplade till ett rico:Record än ett rico:RecordSet.
 
-# 
+# Arkivhierarki
+
+|RDF-egenskap|Värde|
+|------------|-----|
+|schema:isPartOf|URI till överliggande arkivenhet (serie, arkiv)|
+|rico:thingIsTargetOfWholePartRelation|URI till en separat underresurs http://data.riksarkivet.se/archive/{pid}#isPartOf :|
+|&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:WholePartRelation|
+|&nbsp;&nbsp;&nbsp;rico:wholePartRelationHasSource|&nbsp;&nbsp;&nbsp;URI till överliggande arkivenhet|
+|&nbsp;&nbsp;&nbsp;rico:wholePartRelationHasTarget|&nbsp;&nbsp;&nbsp;URI till aktuell arkivenhet|
+|För varje underliggande arkivenhet:<br>schema:hasPart|URI till underliggande arkivenhet|
+|rico:thingIsSourceOfWholePartRelation|URI till en separat underresurs http://data.riksarkivet.se/archive/{pid}#hasParts :|
+|&nbsp;&nbsp;&nbsp;rdf:type|&nbsp;&nbsp;&nbsp;rico:WholePartRelation|
+|&nbsp;&nbsp;&nbsp;rico:wholePartRelationHasSource|&nbsp;&nbsp;&nbsp;URI till aktuell arkivenhet|
+|&nbsp;&nbsp;&nbsp;För varje undeliggande arkivenhet:<br>&nbsp;&nbsp;&nbsp;rico:wholePartRelationHasTarget|&nbsp;&nbsp;&nbsp;URI till underliggande arkivenhet|
