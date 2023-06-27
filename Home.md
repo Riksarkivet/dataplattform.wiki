@@ -18,7 +18,7 @@ International Image Interoperability Framework
 
 REST-API för fritextsökning med facetterad filtrering.
 
-### [[Länkade data, Betaversion|Länkade data]]
+### [[Länkade data, Betaversion|RDF-representation]]
 
 RDF-representation av enskilda poster.
 
