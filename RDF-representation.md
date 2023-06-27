@@ -35,3 +35,5 @@ Riksarkivet har inte tagit fram en egen ontologi. Data mappas till klasser och e
 [[RDF-mappning för arkivenheter|RDF arkivenheter]]
 
 [[RDF-mappning för auktoriteter|RDF auktoriteter]]
+
+[[RDF-mappning för topografier|RDF topografier]]
