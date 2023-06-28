@@ -40,7 +40,7 @@ http://data.riksarkivet.se/api/status
 ```
 ## records
 
-[[Method for the actual search|Search-API---records-english-version]].
+[[Method for the actual search|Search-API records-english-version]].
 
 # Linked data
 
