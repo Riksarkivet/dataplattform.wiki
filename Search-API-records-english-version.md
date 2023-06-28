@@ -1,106 +1,105 @@
 [[Svensk version|Sök-API---records]]
 
-Sök-API:ets huvudmetod, för sökning och filtrering.
+The main method of the Search API, for searching and filtering.
 
 ```
 https://data.riksarkivet.se/api/records?...
 ```
 
-# Parametrar
+# Parameters
 
-**records**-metoden använder query-parametrar för sökvillkor, filtrering, paginering och sortering. Standardvärden på parametrar är markerade med **fetstil**.
+The **records** method uses query parameters for search conditions, filtering, pagination and sorting. Parameter default values are highlighted in **bold**.
 
-## Sökvillkor
+## Search condition
 
-Villkorsparametrarna kan kombineras.
+The condition parameters may be combined.
 
-|Parameter|Användning|Exempel|
+|Parameter|Use|Example|
+|---------|---|-------|
+|text|General free text search|https://data.riksarkivet.se/api/records?text=Nobel|
+|name|Free text search on name|https://data.riksarkivet.se/api/records?name=Nobel|
+|place|Free text search on referenced place name|https://data.riksarkivet.se/api/records?place=Stockholm|
+
+## Sorting
+
+|Parameter|Use|Example|
 |---------|----------|-------|
-|text|Generell fritextsökning|https://data.riksarkivet.se/api/records?text=Nobel|
-|name|Fritextsökning på namn|https://data.riksarkivet.se/api/records?name=Nobel|
-|place|Sökning på refererat platsnamn|https://data.riksarkivet.se/api/records?place=Stockholm|
+|**relevance**|Relevance sort (default)|https://data.riksarkivet.se/api/records?text=Nobel&sort=relevance|
+|alphaAsc|Alphabetic A-Ö, i första hand på namn/titel|https://data.riksarkivet.se/api/records?text=Nobel&sort=alphaAsc|
+|alphaDesc|Alphabetic Ö-A, i första hand på namn/titel|https://data.riksarkivet.se/api/records?text=Nobel&sort=alphaDesc|
+|timeAsc|Time order, oldest first|https://data.riksarkivet.se/api/records?text=Nobel&sort=timeAsc|
+|timeDesc|Time order, newest first|https://data.riksarkivet.se/api/records?text=Nobel&sort=timeDesc|
 
-## Sortering
+## Pagination
 
-|Parameter|Användning|Exempel|
-|---------|----------|-------|
-|**relevance**|Relevanssortering (standardvärde)|https://data.riksarkivet.se/api/records?text=Nobel&sort=relevance|
-|alphaAsc|Alfabetisk A-Ö, i första hand på namn/titel|https://data.riksarkivet.se/api/records?text=Nobel&sort=alphaAsc|
-|alphaDesc|Alfabetisk Ö-A, i första hand på namn/titel|https://data.riksarkivet.se/api/records?text=Nobel&sort=alphaDesc|
-|timeAsc|Tidsordning, äldst först|https://data.riksarkivet.se/api/records?text=Nobel&sort=timeAsc|
-|timeDesc|Tidsordning, nyast först|https://data.riksarkivet.se/api/records?text=Nobel&sort=timeDesc|
+|Parameter|Use|Example|
+|---------|---|-------|
+|offset|Start position in the total search result, default value 0|https://data.riksarkivet.se/api/records?text=Nobel&offset=100|
+|max|Max number of hits in the result list, default value 100|https://data.riksarkivet.se/api/records?text=Nobel&max=20|
 
-## Paginering
+## Filtering
 
-|Parameter|Användning|Exempel|
-|---------|----------|-------|
-|offset|Startposition i det totala sökresultatet, standardvärde 0|https://data.riksarkivet.se/api/records?text=Nobel&offset=100|
-|max|Max antal träffar i svarslistan, standardvärde 100|https://data.riksarkivet.se/api/records?text=Nobel&max=20|
+|Parameter|Use|Example|
+|---------|----|-------|
+|year_min|Earliest year|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
+|year_max|Latest year|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
+|facet|Faceting of the search result, specify one of more filters using *facet name:value[;facet name:value]...*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:Volume|
 
+### Available facets for filtering
 
-## Filtrering
+#### General
 
-|Parameter|Användning|Exempel|
-|---------|----------|-------|
-|year_min|Tidigaste årtal|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
-|year_max|Senaste årtal|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
-|facet|Facettering av sökresultat, ange ett eller flera filter med *facettnamn:värde[;facettnamn:värde]...*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:Volume|
-
-### Tillgängliga facetter för filtrering
-
-#### Generella
-
-|Facettnamn|Beskrivning|Värden|Exempel|
+|Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|ObjectType|Objekttyp, informationsslag|<ul><li>RecordSet (arkivenhet, samling)</li><li>Record (arkivenhet, enskild)</li><li>Agent (auktoritet)</li><li>Topography (topografi)</li></ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
-|Place|Plats, lokalisering|Namn på plats, kan vara hierarkiskt uppbyggt t.ex. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge%20län/Karlshamns%20kommun/Asarums%20församling|
+|ObjectType|Object type, information category|<ul><li>RecordSet (archive record, collection)</li><li>Record (arkiv record, single)</li><li>Agent (authority)</li><li>Topography</li></ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
+|Place|Place, localization|Place name, can be hierarchical e.g. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge%20län/Karlshamns%20kommun/Asarums%20församling|
 
-Övriga facetter är specifika (eller har specifik värdeuppsättning) per objekttyp.
+The other facets are specific (or have specific value sets) for object types.
 
-#### Arkivenheter, RecordSet
+#### Archive records, RecordSet
 
-|Facettnamn|Beskrivning|Värden|Exempel|
+|Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|Type|Arkivenhetstyp|<ul><li>Fonds (Arkiv)</li><li>Series (Serie)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:RecordSet;Type:Series|
+|Type|Record type|<ul><li>Fonds</li><li>Series</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:RecordSet;Type:Series|
 
-#### Arkivenheter, Record
+#### Archive records, Record
 
-|Facettnamn|Beskrivning|Värden|Exempel|
+|Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|Type|Arkivenhetstyp|<ul><li>Volume (Volym)</li><li>Dossier (Dossier-akt)</li><li>Photography (Fotografi)</li><li>MapDrawing (Karta/ritning)</li><li>MotionPicture (Rörlig bild)</li><li>SoundRecording (Ljudupptagning)</li><li>DigitalImage (ADB-upptagning (bildfil))</li><li>DigitalFile (ADB-upptagning (fil))</li><li>DigitalMedium (Databärare för ADB)</li><li>DigitalImageCopy (Bildfileskopia)</li><li>Microfilm (Mikrofilm)</li><li>MicrofilmCopy (Mikrofilmskopia)</li><li>SearchUtility (Sökhjälpmedel)</li><li>Component (Komponent)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:MapDrawing|
+|Type|Record type|<ul><li>Volume</li><li>Dossier</li><li>Photography</li><li>MapDrawing</li><li>MotionPicture</li><li>SoundRecording</li><li>DigitalImage</li><li>DigitalFile</li><li>DigitalMedium</li><li>DigitalImageCopy</li><li>Microfilm</li><li>MicrofilmCopy</li><li>SearchUtility (Search aid)</li><li>Component</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:MapDrawing|
 
-#### Arkivenheter, RecordSet och Record
+#### Archive record, RecordSet and Record
 
-|Facettnamn|Beskrivning|Värden|Exempel|
+|Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|ArchivalInstitution|Arkivinstitution (förvarande arkiv)|Namn på arkivinstitution, t.ex. *Riksarkivet i Stockholm/Täby*, *Arkivenheten, Region Värmland*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;ArchivalInstitution:Riksarkivet%20i%20Täby,%20Krigsarkivet|
-|Provenance|Auktoritetskategori för arkivbildare (upphov)|<ul><li>GovernmentAuthority (Statlig myndighet)</li><li>MunicipalAuthority (Kommunal myndighet)</li><li>Company (Företag)</li><li>Association (Förening)</li><li>Village (By)</li><li>Homestead (Gård)</li><li>Person (Familj/släkt)</li><li>Other (Övriga)</li><li>Unspecified (Ej fastställd)</li></ul>|
+|ArchivalInstitution|Archival institution (holding archive)|Name of archival institution, e.g. *Riksarkivet i Stockholm/Täby*, *Arkivenheten, Region Värmland*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;ArchivalInstitution:Riksarkivet%20i%20Täby,%20Krigsarkivet|
+|Provenance|Authority category for provenance|<ul><li>GovernmentAuthority</li><li>MunicipalAuthority</li><li>Company</li><li>Association</li><li>Village</li><li>Homestead</li><li>Person (Family)</li><li>Other</li><li>Unspecified</li></ul>|
 
-#### Auktoriteter
+#### Authorities
 
-|Facettnamn|Beskrivning|Värden|Exempel|
+|Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|Type|Auktoritetstyp|<ul><li>FormerGovernmentAuthority (Myndighet (upphörd))</li><li>GovernmentAuthority (Myndighet)</li><li>ArchivalInstitution (Arkivinstitution)</li><li>FormerGovernmentAuthorityUnitArkivinstitution (Enhet inom myndighet (upphörd))</li><li>GovernmentAuthorityUnit (Enhet inom myndighet)</li><li>Depot (Depå)</li><li>FormerOrganization (Organisation (upphörd))</li><li>Organization (Organisation)</li><li>FormerOrganizationUnit (Organisatorisk enhet (upphörd))</li><li>OrganizationUnit (Organisatorisk enhet)<br>Person (Person)</li><li>UnidentifiedPerson (Person (oident.))</li><li>Family (Familj)</li><li>SystemAuthority (Systemauktoritet)</li><li>Congress (Kongress)</li><li>FormerPublicContractor (Organ med offentligt uppdrag (upphört))</li><li>PublicContractor (Organ med offentligt uppdrag)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Agent;Type:Family|
+|Type|Authority type|<ul><li>FormerGovernmentAuthority</li><li>GovernmentAuthority</li><li>ArchivalInstitution</li><li>FormerGovernmentAuthorityUnit (Unit within former authority)</li><li>GovernmentAuthorityUnit (Unit within former authority)</li><li>Depot</li><li>FormerOrganization</li><li>Organization</li><li>FormerOrganizationUnit</li><li>OrganizationUnit<br>Person (Person)</li><li>UnidentifiedPerson</li><li>Family</li><li>SystemAuthority</li><li>Congress (Kongress)</li><li>FormerPublicContractor</li><li>PublicContractor</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Agent;Type:Family|
 
-#### Topografier
+#### Topographies
 
-|Facettnamn|Beskrivning|Värden|Exempel|
+|Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|Type|Topografityp|<ul><li>Country (Land)</li><li>County (Län)</li><li>Bailiwick (Fögderi / stad)</li><li>Parish (Socken / församling)</li><li>Municipality (Kommun)</li><li>Diocese (Stift)</li><li>Decanate (Kontrakt)</li><li>Pastorship (Pastorat)</li><li>CourtOfAppeal (Hovrätt)</li><li>Jurisdiction (Domsaga / rådhusrätt)</li><li>Hundred (Härad / stad / skeppslag)</li><li>DistrictCourt (Tingsrätt)</li><li>MilitaryDivision (Militär indelning)</li><li>Province (Landskap)</li><li>AncientProvince (Folkland)</li><li>SettlementUnit (Bebyggelseenhet)<br>ParishPart (Sockendel / skate)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
+|Type|Topography type|<ul><li>Country</li><li>County</li><li>Bailiwick</li><li>Parish</li><li>Municipality</li><li>Diocese</li><li>Decanate</li><li>Pastorship</li><li>CourtOfAppeal</li><li>Jurisdiction</li><li>Hundred</li><li>DistrictCourt</li><li>MilitaryDivision</li><li>Province</li><li>AncientProvince (Folkland, old swedish division)</li><li>SettlementUnit<br>ParishPart</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
 
-# Sökresultat
+# Search result
 
-Sökresultatet är ett JSON-objekt med fyra beståndsdelar.
+The search result is a JSON object with four sections.
 
 ## Header
 
-Header-sektionen består av fyra element direkt i toppen av resultatobjektet:
+The Header sektionen is four elements directly in the root level of the result object:
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|totalHits|Totalt antal träffar i sökningen|
-|hits|Antal träffar på den här pagineringssidan av sökningen|
-|offset|Position i pagineringen av sökningen, som antal resultatposter, inte sidnummer, så innebär t.ex. **hits=100**, **offset=200** att sökresultatet listar post 201-300 i det totala resultatet|
+|totalHits|Total number of hits in the search|
+|hits|Number of hits on this page of the search|
+|offset|Pagination position, specified as the number of result items, not page number, e.g. **hits=100**, **offset=200** means that the page result lists item 201-300 in the total result|
 
 ```
 {
@@ -110,7 +109,7 @@ Header-sektionen består av fyra element direkt i toppen av resultatobjektet:
    ...
 ```
 
-## Facetter
+## Facets
 
 Facetter för filtrering av sökresultatet finns i en array under elementet **facets**.
 
