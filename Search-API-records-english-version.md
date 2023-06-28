@@ -1,4 +1,4 @@
-[[Svensk version|Sök API records]]
+[[Svensk version|Sök-API---records]]
 
 Sök-API:ets huvudmetod, för sökning och filtrering.
 
