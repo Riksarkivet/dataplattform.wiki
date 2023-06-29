@@ -1,4 +1,4 @@
-[[English version|RDF-topograhies-english-version]]
+[[English version|RDF-topographies-english-version]]
 
 Topografier har idag enbart enkel mappning. Mappning till Records in Context tillkommer i framtiden.
 
@@ -57,4 +57,4 @@ RDF-resurser för bebyggelsenheter (äldre bebyggelse, byar, gårdar), som regis
 |http://data.riksarkivet.se/tora/schema/militaryDivision|http://data.riksarkivet.se/tora/{id} (militär indelning)|
 |http://data.riksarkivet.se/tora/schema/diocese|http://data.riksarkivet.se/tora/{id} (stift)|
 
-**Att notera:** koppligarna till överliggande administrativa enheter kan ha flera värden, t.ex. kan en församling ha ingått i olika kommun vid olika tidsperioder. Dessa tidsperioder finns inte i RDF-representationen idag.
+**Att notera:** kopplingarna till överliggande administrativa enheter kan ha flera värden, t.ex. kan en församling ha ingått i olika kommun vid olika tidsperioder. Dessa tidsperioder finns inte i RDF-representationen idag.
