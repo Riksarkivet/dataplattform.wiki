@@ -31,7 +31,7 @@ Archive record resources have two RDF representations, one simple, based primari
 |-- rico:hasIdentifierType|-- http://data.riksarkivet.se/concept/IdentifierType/ExtraId|
 |-- rico:textualValue|-- Extra id (text)|
 
-Note that the archive record types **Volumem** and **Dossier** are used for collections of documents and thus could be represented as**rico:RecordSet**. However, the individual documents are normally not separately registered. When a volume or dossier is digitized, the batch of images of inidividual documents is connected to the volume or dossier. Instantiations of the archive record (see below), both physical and digital, are more logically connected to a rico:Record than to a rico:RecordSet.
+Note that the archive record types **Volume** and **Dossier** are used for collections of documents and thus could be represented as**rico:RecordSet**. However, the individual documents are normally not separately registered. When a volume or dossier is digitized, the batch of images of inidividual documents is connected to the volume or dossier. Instantiations of the archive record (see below), both physical and digital, are more logically connected to a rico:Record than to a rico:RecordSet.
 
 # Archive hierarchy
 
