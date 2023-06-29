@@ -111,7 +111,7 @@ The Header sektionen is four elements directly in the root level of the result o
 
 ## Facets
 
-Facetter för filtrering av sökresultatet finns i en array under elementet **facets**.
+The filtering facets are found in an array under the **facets** element.
 
 ```
    ...
@@ -120,23 +120,23 @@ Facetter för filtrering av sökresultatet finns i en array under elementet **fa
    ],
    ...
 ```
-Varje facett är ett objekt med följande element:
+Each facet is an object with these elements:
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|name|Facettnamn:<ul><li>ObjectType</li><li>Type</li><li>ArchivalInstitution</li><li>Provenance</li><li>Place</li></ul>|
-|values|En array med facettvärden|
+|name|Facet name:<ul><li>ObjectType</li><li>Type</li><li>ArchivalInstitution</li><li>Provenance</li><li>Place</li></ul>|
+|values|Array of facet values|
 
-### Facettvärde
+### Facet value
 
-JSON-objekt med följande element:
+Object with these elements:
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|value|Värde (text)|
-|hits|Antal träffar som har det värdet i facettfältet (heltal)|
-|url|URL till sök-API för att göra samma sökning, med filtrering på aktuellt facettvärde<br>T.ex. https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType%3ARecord%3BType%3AVolume&offset=0&max=100&sort=relevance<br>OBS! URL-encoding|
-|subFacets (finns inte alltid)|Lista med underfacetter, dvs filtrering specifik för det överordnade facettvärdet, underfacetter har samma struktur som facettvärden, se nedan|
+|value|Value (text)|
+|hits|Number of hits with this value in the facet field (heltal)|
+|url|Search API URL to repeat the current search, filtered on the facet value at hand.<br>E.g. https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType%3ARecord%3BType%3AVolume&offset=0&max=100&sort=relevance<br>NB! URL-encoding|
+|subFacets (not always present)|List of sub-facets, i.e. filtering specific to the superior facet value, sub-facets have the same structure as facet values|
 
 ```
    "facets": [
@@ -161,35 +161,35 @@ JSON-objekt med följande element:
    ]
 ```
 
-## Resultatlista
+## Result list
 
-Själva resultatlistan finns som en array under elementet **items**. 
+The actual result list is an array under the element **items**. 
 
-### Resultatpost
+### Result item
 
-JSON-objekt med följande element:
+JSON object with these elements:
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|id|Postens persistenta id (text), ser lite olika ut för olika objekttyper<br><br><ul><li>Arkivenheter - Base 62-enkodad UUID, t.ex. **63zworBzgX0hO3dzp9XkbC**</li><li>Auktoriteter - Base 62-enkodad UUID, t.ex. **iptBxAgXqn6ULG2G9x3yT1**</li><li>Topografier - databas-id, numeriskt, upp till 9 siffror, t.ex. **569**</li></ul>|
-|objectType|Objekttyp<br><br><ul><li>RecordSet - arkivenhet, samling</li><li>Record - arkivenhet, enskild</li><li>Agent - auktoritet</li><li>Topography - plats</li></ul>|
-|type|Detaljerad typ, inom respektive objekttyp (text)|
-|caption|Namn/titel (text)|
-|metadata|JSON-objekt med metadata om posten, exakt uppsättning element skiljer mellan objekttyperna|
-|_links|JSON-objekt med länkar till olika representationer av posten<br><br><ul><li>self - postens länkade data-URI</li><li>html - webbsida för posten</li><li>rdf/xml - RDF, serialiserad som RDF/XML</li><li>json-ld - RDF, serialiserad som JSON-LD</li><li>ead/ra - EAD-XML, Riksarkivets EAD 2002-schema (endast arkivenheter)</li><li>ead/ape - EAD-XML, Archives Portal Europes schema (endast arkivenheter)</li><li>image - URI till IIIF-manifest (om det finns tillgängligt)</li></ul>|
+|id|Persistent id (text), differenr format for different object types<br><br><ul><li>Archive record - Base 62-encoded UUID, e.g. **63zworBzgX0hO3dzp9XkbC**</li><li>Authorities - Base 62-encoded UUID, e.g. **iptBxAgXqn6ULG2G9x3yT1**</li><li>Topographies - database id, numeric, up to 9 figures, e.g. **569**</li></ul>|
+|objectType|Object type<br><br><ul><li>RecordSet - arkive record, collection</li><li>Record - archive record, single</li><li>Agent - authority</li><li>Topography - place</li></ul>|
+|type|Detailed type, within each object type (text)|
+|caption|Name/title (text)|
+|metadata|JSON object with metadata for the item, exact elements depends on object type|
+|_links|JSON object with links to representations of the item<br><br><ul><li>self - the item's linked data URI</li><li>html - web page for the item</li><li>rdf/xml - RDF, serialized as RDF/XML</li><li>json-ld - RDF, serialized as JSON-LD</li><li>ead/ra - EAD-XML, National Archives EAD 2002 schema (archive records only)</li><li>ead/ape - EAD-XML, Archives Portal Europes EAD 2002 schema (archive records only)</li><li>image - URI to IIIF manifest (if available)</li></ul>|
 
 ### Metadata
 
-#### Arkivenheter
+#### Archive records
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|referenceCode|Referenskod, människoläsbar arkividentitet (text)|
-|hierarchy|Arkivenhetens hierarki, arkiv/underarkiv/serie/underserie/..., array med JSON-objekt<br><br><ul><li>uri - arkivenhetens länkade data-URI</li><li>caption - arkivenhetens namn/titel</li><li>date - datering</li></ul>|
-|provenance|Arkivbildare, ursprung, array med JSON-objekt, samma struktur som hierarchy|
-|archivalInstitution|Arkivinstiution, förvarande arkiv, array med JSON-objekt, samma struktur som hierarchy|
-|date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal, t.ex. *"1951 - November 1. Stockholm - Södermanland 1."*|
-|note|Anmärkning (text)|
+|referenceCode|Reference code, human readable archive identity (text)|
+|hierarchy|The archive record's hierarchy, fonds/sub-fonds/series/sub-series/..., array of JSON objects<br><br><ul><li>uri - linked data URI of the archive record</li><li>caption - name/title</li><li>date - dating</li></ul>|
+|provenance|Provenance, array of JSON objects, structure same as for hierarchy|
+|archivalInstitution|Archival instiution, holding archive, array of JSON objects, struktur same as for hierarchy|
+|date|Dating (text), NB! the dates are not normalized, there can be other text than just year numbers, e.g. *"1951 - November 1. Stockholm - Södermanland 1."*|
+|note|Note (text)|
 
 ```
    ...
@@ -231,30 +231,30 @@ JSON-objekt med följande element:
    ...
 ```
 
-#### Auktoriteter
+#### Authorities
 
 |Element|Beskrivning|
 |-------|-----------|
-|referenceCode|Referenskod, människoläsbar identitet (text)|
-|date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal|
+|referenceCode|Reference code, human readable identity (text)|
+|date|Dating (text), NB! the dates are not normalized, there can be other text than just year numbers|
 
-#### Topografier
+#### Topographies
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|referenceCode|Referenskod, människoläsbar identitet (text)|
-|partOf|Närmast överordnade topografier, array med JSON-objekt, samma struktur som hierarchy för arkivenheter|
-|date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal|
+|referenceCode|Reference code, human readable identity (text)|
+|partOf|Closest superior topographies, array of JSON objects, structure same as for archive records hierarchy|
+|date|Dating (text), NB! the dates are not normalized, there can be other text than just year numbers|
 
-## Länkar
+## Links
 
-Länkar för sökresultatet som helhet finns i ett JSON-objekt under elementet **_links**.
+Links for the entire search result are collected in a JSON object under the element **_links**.
 
-|Element|Beskrivning|
+|Element|Description|
 |-------|-----------|
-|self|URL till den aktuella sökningen|
-|next|URL till nästa sida i pagineringen (ny offset = offset + max)|
-|previous|URL till föregående sida i pagineringen (ny offset = offset - max)|
+|self|URL to the current search|
+|next|URL to the next result page (new offset = offset + max)|
+|previous|URL to the previous result page (new offset = offset - max)|
 
 ```
    _links": {
