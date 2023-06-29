@@ -1,3 +1,5 @@
+[[English version|RDF-topograhies-english-version]]
+
 Topografier har idag enbart enkel mappning. Mappning till Records in Context tillkommer i framtiden.
 
 # Namespace
