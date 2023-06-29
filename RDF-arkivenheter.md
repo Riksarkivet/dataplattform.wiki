@@ -1,3 +1,5 @@
+[[English version|RDF-archive-records-english-version]]
+
 Resurser för arkivenheter har två RDF-representationer, en enkel, huvudsakligen baserad på [schema.org](https://schema.org/) och en mer komplex enligt arkivdatastandarden [Records in Context](https://www.ica.org/standards/RiC/RiC-O_v0-2.html). Det är värt att notera att Records in Context i nuläget inte är fastställd utan föreligger i version 0.2.
 
 # Namespace
