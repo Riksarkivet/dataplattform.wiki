@@ -1,3 +1,5 @@
+[[English version|RDF-authorities-english-version|]]
+
 Auktoriteter har idag enbart enkel mappning. Mappning till Records in Context tillkommer i framtiden.
 
 # Namespace
