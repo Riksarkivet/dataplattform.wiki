@@ -99,30 +99,30 @@ Endast stöd för "default"
 #### "Region" / Utsnitt
 		
 Exempel på "full" (fullständig): 
-http://lbiiif.riksarkivet.se/arkis!C0002787_00008/full/max/0/default.jpg
+http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/0/default.jpg
 
 Exempel på "square" (kvadratisk): 
-http://lbiiif.riksarkivet.se/arkis!C0002787_00030/square/max/0/default.jpg
+http://lbiiif.riksarkivet.se/arkis!R0001216_00005/square/max/0/default.jpg
 
 Exempel på utsnitt baserat på absoluta pixelvärden: 
-http://lbiiif.riksarkivet.se/arkis!C0002787_00008/300,300,100,100/max/0/default.jpg
+http://lbiiif.riksarkivet.se/arkis!R0001216_00005/300,300,100,100/max/0/default.jpg
 
 
 #### "Size" / Skalning
 
-Skala på fast bredd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/300,/0/default.jpg
+Skala på fast bredd: http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/300,/0/default.jpg
 
-Skala på fast höjd: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/,500/0/default.jpg
+Skala på fast höjd: http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/,500/0/default.jpg
 
-Skala på fast bredd och höjd (ändrar bildens proportioner): http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/500,300/0/default.jpg
+Skala på fast bredd och höjd (ändrar bildens proportioner): http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/500,300/0/default.jpg
 
 #### Rotation
 
-Ingen rotation (0): http://lbiiif.riksarkivet.se/arkis!C0002787_00008/full/max/0/default.jpg
+Ingen rotation (0): http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/0/default.jpg
 
-Rotation 90 grader medurs: https://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/max/90/default.jpg
+Rotation 90 grader medurs: https://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/90/default.jpg
 
-Rotation 90 grader medurs och speglad: https://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/max/!90/default.jpg
+Rotation 90 grader medurs och speglad: https://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/!90/default.jpg
 
 ## IIIF Presentation
 
