@@ -98,29 +98,29 @@ Support for "default" only.
 #### "Region" / Crop
 		
 Example, "full" (complete image): 
-http://lbiiif.riksarkivet.se/arkis!C0002787_00008/full/max/0/default.jpg
+http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/0/default.jpg
 
 Example, "square" (centered square): 
-http://lbiiif.riksarkivet.se/arkis!C0002787_00030/square/max/0/default.jpg
+http://lbiiif.riksarkivet.se/arkis!R0001216_00005/square/max/0/default.jpg
 
 Example, crop based on absolute pixel coordinates:
-http://lbiiif.riksarkivet.se/arkis!C0002787_00008/300,300,100,100/max/0/default.jpg
+http://lbiiif.riksarkivet.se/arkis!R0001216_00005/300,300,100,100/max/0/default.jpg
 
 #### "Size" / Scaling
 
-Fixed width scaling: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/300,/0/default.jpg
+Fixed width scaling: http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/300,/0/default.jpg
 
-Fixed height scaling: http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/,500/0/default.jpg
+Fixed height scaling: http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/,500/0/default.jpg
 
-Fixed width and height scaling (changes image aspect): http://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/500,300/0/default.jpg
+Fixed width and height scaling (changes image aspect): http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/500,300/0/default.jpg
 
 #### Rotation
 
-No rotation (0): http://lbiiif.riksarkivet.se/arkis!C0002787_00008/full/max/0/default.jpg
+No rotation (0): http://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/0/default.jpg
 
-Rotation 90 clockwise: https://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/max/90/default.jpg
+Rotation 90 clockwise: https://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/90/default.jpg
 
-Rotation 90 clockwise and mirrored: https://lbiiif.riksarkivet.se/arkis!C0002787_00030/full/max/!90/default.jpg
+Rotation 90 clockwise and mirrored: https://lbiiif.riksarkivet.se/arkis!R0001216_00005/full/max/!90/default.jpg
 
 ## IIIF Presentation
 
