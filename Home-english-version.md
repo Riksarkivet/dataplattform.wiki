@@ -14,6 +14,14 @@ Open Archives Initiative - Protocol for Metadata Harvesting
 
 International Image Interoperability Framework
 
+### [[Search-API, Beta|Search-API]]
+
+REST-API to search the archival descriptions and metadata.
+
+### [[Linked data, Beta|RDF-representation-english-version]]
+
+RDF-representations of archival documents.
+
 ### [Examples](Examples-english-version)
 
 Code examples, for OAI-PMH and IIIF
