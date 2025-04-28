@@ -180,8 +180,9 @@ IIIF Content Search möjliggör sökning inom en AI-transkriberad volym.
 
 ### Exempel på anrop:
 https://lbiiif.riksarkivet.se/search/arkis!40008511?q=kaffe
+
 https://lbiiif.riksarkivet.se/search/arkis!A0068583?q=juveler
-https://lbiiif.riksarkivet.se/search/arkis!A0068721?q="Jonas Alströmer"
+
 
 
 ## CORS
