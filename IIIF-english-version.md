@@ -4,7 +4,7 @@ The National Archives publish publiclly available digitized archival items using
 
 * [IIIF Image 3.0](https://iiif.io/api/image/3.0/) and [IIIF Image 2.0](https://iiif.io/api/image/2.0/) for image management
 * [IIIF Presentation 3.0](https://iiif.io/api/presentation/3.0/) for media presentation and browsing
-* [IIIF Search 1.0](https://iiif.io/api/search/1.0/) for searching within IIIF resources
+* [IIIF Content Search 1.0](https://iiif.io/api/search/1.0/) for searching within IIIF resources
 
 In the IIIF standards are also 
 
