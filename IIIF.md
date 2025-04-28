@@ -4,7 +4,7 @@ Riksarkivet tillgängliggör publika digitiserade arkivhandlingar via IIIF (Inte
 
 * [IIIF Image 3.0](https://iiif.io/api/image/3.0/) och [IIIF Image 2.0](https://iiif.io/api/image/2.0/) för bildhantering
 * [IIIF Presentation 3.0](https://iiif.io/api/presentation/3.0/) för presentation. 
-* [IIIF Search 1.0](https://iiif.io/api/search/1.0/) för sökning inom IIIF-resurser
+* [IIIF Content Search 1.0](https://iiif.io/api/search/1.0/) för sökning inom IIIF-resurser
 
 Utöver dessa ingår följande i IIIF-standarden
 
