@@ -4,11 +4,11 @@ The National Archives publish publiclly available digitized archival items using
 
 * [IIIF Image 3.0](https://iiif.io/api/image/3.0/) and [IIIF Image 2.0](https://iiif.io/api/image/2.0/) for image management
 * [IIIF Presentation 3.0](https://iiif.io/api/presentation/3.0/) for media presentation and browsing
+* [IIIF Search 1.0](https://iiif.io/api/search/1.0/) for searching within IIIF resources
 
 In the IIIF standards are also 
 
 * [IIIF Authentication 1.0](https://iiif.io/api/auth/1.0/) for autentication of media resources
-* [IIIF Search 1.0](https://iiif.io/api/search/1.0/) for searching within IIIF resources
 * [IIIF Change Discovery 1.0](https://iiif.io/api/discovery/1.0/) for publishing changes in IIIF resources
 * [IIIF Content State](https://iiif.io/api/content-state/1.0/) for specifying presentation state for sharing or bookmarking.
 
@@ -172,6 +172,14 @@ There are several open source viewing applications for IIIF manifests, e.g.
 At the lowest level, primarily corresponding to archival records of the type **series**, a Collection contains references to Manifests, which correspond to archival record of the type **volume** or **map/drawing**. Internal references, to volumes in other series (**See:** in the search service), are included in the **items** list if they refer within the same archive. References to volumes in other archives are displayed in the search service but are not included in IIIF Collections because of technical limitations.
 
 The content and structure of presentation resources are described in [the Presentation API specification](https://iiif.io/api/presentation/3.0/).
+
+## IIIF Content Search
+IIIF Content Search makes it possible to search within one AI-transcribed volume.
+
+### Exemple requests:
+https://lbiiif.riksarkivet.se/search/arkis!40008511?q=kaffe
+
+https://lbiiif.riksarkivet.se/search/arkis!A0068583?q=juveler
 
 ## CORS
 
