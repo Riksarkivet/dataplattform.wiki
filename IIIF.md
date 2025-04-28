@@ -4,11 +4,11 @@ Riksarkivet tillgängliggör publika digitiserade arkivhandlingar via IIIF (Inte
 
 * [IIIF Image 3.0](https://iiif.io/api/image/3.0/) och [IIIF Image 2.0](https://iiif.io/api/image/2.0/) för bildhantering
 * [IIIF Presentation 3.0](https://iiif.io/api/presentation/3.0/) för presentation. 
+* [IIIF Search 1.0](https://iiif.io/api/search/1.0/) för sökning inom IIIF-resurser
 
 Utöver dessa ingår följande i IIIF-standarden
 
 * [IIIF Authentication 1.0](https://iiif.io/api/auth/1.0/) för autenticering av bildresurser
-* [IIIF Search 1.0](https://iiif.io/api/search/1.0/) för sökning inom IIIF-resurser
 * [IIIF Change Discovery 1.0](https://iiif.io/api/discovery/1.0/) för publicering av ändringar i IIIF-resurser
 * [IIIF Content State](https://iiif.io/api/content-state/1.0/) for specifying presentation state for sharing or bookmarking
 
@@ -174,6 +174,15 @@ Det finns flera visningstillämpningar för IIIF-manifest med öppen källkod, t
 På nedersta nivå, som normalt motsvarar arkivenheter av typen **serie**, innehåller en Collection referenser till Manifest, som normalt motsvarar arkivenheter av typen **volym** eller **karta/ritning**. Interna referenser, till volymer i andra serier (**Se:** i Riksarkivets söktjänst), är inkluderade i **items**-listan om de hänvisar inom samma arkiv. Referenser till volymer i andra arkiv visas i söktjänsten men följer inte med i IIIF Collections på grund av tekniska begränsningar.
 
 Presentationsresursernas innehåll och struktur finns beskrivna i [specifikation för Presentation API](https://iiif.io/api/presentation/3.0/).
+
+## IIIF Content Search
+IIIF Content Search möjliggör sökning inom en AI-transkriberad volym.
+
+### Exempel på anrop:
+https://lbiiif.riksarkivet.se/search/arkis!40008511?q=kaffe
+https://lbiiif.riksarkivet.se/search/arkis!A0068583?q=juveler
+https://lbiiif.riksarkivet.se/search/arkis!A0068721?q="Jonas Alströmer"
+
 
 ## CORS
 
