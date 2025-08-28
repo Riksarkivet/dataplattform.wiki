@@ -19,6 +19,7 @@ Villkorsparametrarna kan kombineras.
 |text|Generell fritextsökning|https://data.riksarkivet.se/api/records?text=Nobel|
 |name|Fritextsökning på namn|https://data.riksarkivet.se/api/records?name=Nobel|
 |place|Sökning på refererat platsnamn|https://data.riksarkivet.se/api/records?place=Stockholm|
+|transcribed_text|Fritextsökning i arkivhandlingars AI-transkriberade text. OBS måste kombineras med parameter: only_digitised_materials=true|https://data.riksarkivet.se/api/records?transcribed_text="kaffe"&only_digitised_materials=true&limit=100|
 
 ## Sortering
 
@@ -44,6 +45,7 @@ Villkorsparametrarna kan kombineras.
 |---------|----------|-------|
 |year_min|Tidigaste årtal|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
 |year_max|Senaste årtal|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
+|only_digitised_materials|Endast digitaliserat material|https://data.riksarkivet.se/api/records?text=Nobel&only_digitised_materials=true|
 |facet|Facettering av sökresultat, ange ett eller flera filter med *facettnamn:värde[;facettnamn:värde]...*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:Volume|
 
 ### Tillgängliga facetter för filtrering
