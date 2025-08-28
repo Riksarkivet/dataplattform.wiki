@@ -19,7 +19,7 @@ The condition parameters may be combined.
 |text|General free text search|https://data.riksarkivet.se/api/records?text=Nobel|
 |name|Free text search on name|https://data.riksarkivet.se/api/records?name=Nobel|
 |place|Free text search on referenced place name|https://data.riksarkivet.se/api/records?place=Stockholm|
-|transcribed_text|Free text search in the AI-transcribed text of the documents|https://data.riksarkivet.se/api/records?transcribed_text="kaffe"&only_digitised_materials=true&limit=100|
+|transcribed_text|Free text search in the AI-transcribed text of the documents. Must be combined with parameter: only_digitised_materials=true|https://data.riksarkivet.se/api/records?transcribed_text="kaffe"&only_digitised_materials=true&limit=100|
 
 ## Sorting
 
