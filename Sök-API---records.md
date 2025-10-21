@@ -181,6 +181,17 @@ JSON-objekt med följande element:
 |metadata|JSON-objekt med metadata om posten, exakt uppsättning element skiljer mellan objekttyperna|
 |_links|JSON-objekt med länkar till olika representationer av posten<br><br><ul><li>self - postens länkade data-URI</li><li>html - webbsida för posten</li><li>rdf/xml - RDF, serialiserad som RDF/XML</li><li>json-ld - RDF, serialiserad som JSON-LD</li><li>ead/ra - EAD-XML, Riksarkivets EAD 2002-schema (endast arkivenheter)</li><li>ead/ape - EAD-XML, Archives Portal Europes schema (endast arkivenheter)</li><li>image - URI till IIIF-manifest (om det finns tillgängligt)</li></ul>|
 
+#### Exponering av URI till IIIF manifest i resultatpost
+
+Resultatposten exponerar URI till IIIF manifest när följande förutsättningar är uppfyllda:
+
+* Arkivmaterialet som resulatposten representerar är digitiserat, dvs har ett bildmaterial kopplat till sig.
+* Arkivmaterialet är fritt från restriktioner gällande personuppgifter och sekretess.
+* Arkiv- och bildmaterialet är rättighetsmärkt med en öppen licens, t ex Public Domain Mark (PDM), CC-BY eller CC0.
+* Arkivmaterialets datering är äldre än 70 år.
+
+[Mer information om åtkomst till digitiserat arkivmaterial via IIIF](https://github.com/Riksarkivet/dataplattform/wiki/IIIF#r%C3%A4ttigheter).
+
 ### Metadata
 
 #### Arkivenheter
