@@ -4,6 +4,8 @@ The National Archives use [RDF](https://www.w3.org/RDF/) for representing single
 
 Previously, there is linked data for topographies, specifically older settlements (villages, farmsteads), registered in the [TORA project](https://riksarkivet.se/tora). The TORA resources are externally stored in [EntryScape](https://tora.entryscape.net/tora/), which also provides a web app for searching and preentation. The RDF representation in EntryScape has some minor differences from what is used elsewhere, e.g. the URIs using **https** instead of **http**.
 
+Only records administered by the Swedish National Archives are accessible as linked data representations. Records provided to the National Archives Database by external archival institutions and data providers are not accessible.
+
 # URIs
 
 The RDF resources have a http URI in the domain **data.riksarkivet.se** for persistent identifier. 
