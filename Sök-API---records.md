@@ -43,8 +43,8 @@ Villkorsparametrarna kan kombineras.
 
 |Parameter|Användning|Exempel|
 |---------|----------|-------|
-|year_min|Tidigaste årtal|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
-|year_max|Senaste årtal|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
+|year_min|Tidigaste årtal. (Söker i både arkivpostens datering samt relaterad arkivbildares (provenance) datering.)|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
+|year_max|Senaste årtal. (Söker i både arkivpostens datering samt relaterad arkivbildares (provenance) datering.)|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
 |only_digitised_materials|Endast digitaliserat material|https://data.riksarkivet.se/api/records?text=Nobel&only_digitised_materials=true|
 |facet|Facettering av sökresultat, ange ett eller flera filter med *facettnamn:värde[;facettnamn:värde]...*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:Volume|
 
