@@ -36,7 +36,7 @@ Villkorsparametrarna kan kombineras.
 |Parameter|Användning|Exempel|
 |---------|----------|-------|
 |offset|Startposition i det totala sökresultatet, standardvärde 0|https://data.riksarkivet.se/api/records?text=Nobel&offset=100|
-|max|Max antal träffar i svarslistan, standardvärde 100|https://data.riksarkivet.se/api/records?text=Nobel&max=20|
+|limit|Max antal träffar i svarslistan, standardvärde 100|https://data.riksarkivet.se/api/records?text=Nobel&limit=20|
 
 
 ## Filtrering
