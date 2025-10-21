@@ -207,9 +207,19 @@ för alla anrop. Se [[reverse proxy med Apache HTTP Server|Proxy-httpd]] och [[r
 
 ## Rättigheter
 
-IIIF Presentation- och IIIF Image-APIerna ger tillgång till data som berör öppet (ej sekretessbelagt) arkivmaterial som är äldre än 110 år.
+### Full åtkomst
 
-IIIF Presentation manifest och IIIF Image är tillgängliga för bildmaterial som har explicit rättighetsmärkning. Tilldelning av rättighetsmärkning är ett pågående arbete.
+IIIF APIerna ger full åtkomst till bildmaterial där följande förutsättningar är uppfyllda:
+* Arkivmaterialet är fritt från restriktioner gällande personuppgifter och sekretess.
+* Bild- och arkivmaterialet är rättighetsmärkt med en öppen licens, t ex Public Domain Mark (PDM), CC-BY eller CC0.
+* Arkivmaterialets datering är äldre än 110 år.
+
+### Begränsad åtkomst
+
+IIIF APIerna tillåter begränsad åtkomst till bildmaterial där ovan krav uppfylls men där arkivmaterialets datering istället är yngre än 110 år. För att nå detta bildmaterial via IIIF behöver användaren vara inloggad i [Riksarkivets söktjänst](https://sok.riksarkivet.se/) i en webbläsarflik och göra anrop mot IIIF i en annan flik. 
+
+Allt bildmaterial som användaren kan se i inloggat läge i Riksarkivets söktjänst går att nå via IIIF på detta sätt.
+
 
 ## Hitta bild-id från arkivenhet/pid
 
