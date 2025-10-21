@@ -42,8 +42,8 @@ The condition parameters may be combined.
 
 |Parameter|Use|Example|
 |---------|----|-------|
-|year_min|Earliest year|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
-|year_max|Latest year|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
+|year_min|Earliest year. (Searches both in the archival record's date and the related archive creator's date (provenance).|https://data.riksarkivet.se/api/records?text=Nobel&year_min=1900|
+|year_max|Latest year. (Searches both in the archival record's date and the related archive creator's date (provenance).|https://data.riksarkivet.se/api/records?text=Nobel&year_max=1920|
 |only_digitised_materials|Show only digitised material|https://data.riksarkivet.se/api/records?text=Nobel&only_digitised_materials=true|
 |facet|Faceting of the search result, specify one of more filters using *facet name:value[;facet name:value]...*|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Record;Type:Volume|
 
