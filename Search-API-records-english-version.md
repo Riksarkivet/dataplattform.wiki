@@ -36,7 +36,7 @@ The condition parameters may be combined.
 |Parameter|Use|Example|
 |---------|---|-------|
 |offset|Start position in the total search result, default value 0|https://data.riksarkivet.se/api/records?text=Nobel&offset=100|
-|max|Max number of hits in the result list, default value 100|https://data.riksarkivet.se/api/records?text=Nobel&max=20|
+|limit|Max number of hits in the result list, default value 100|https://data.riksarkivet.se/api/records?text=Nobel&limit=20|
 
 ## Filtering
 
