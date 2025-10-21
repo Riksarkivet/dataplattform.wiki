@@ -24,7 +24,7 @@ Metod som returnerar versionsnummer på sök-APIet.
 http://data.riksarkivet.se/api/version
 ```
 {
-    "apiVersion": "0.9.0.1"
+    "apiVersion": "1.0.0.8"
 }
 ```
 ## status
