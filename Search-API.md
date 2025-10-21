@@ -11,6 +11,8 @@ Limitations in version 1.0.0.8:
 * The RDF representation is not complete
 * There are no RDF resources for concepts etc. (the URIs are not dereferencable)
 
+Only records administered by the Swedish National Archives are accessible in Search-API. Records provided to the National Archives Database by external archival institutions and data providers are not accessible.
+
 # API specification
 
 [OpenAPI definition](https://app.swaggerhub.com/apis/Riksarkivet-Sweden/Riksarkivet-search/0.0.7)
