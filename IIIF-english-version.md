@@ -207,9 +207,19 @@ for all proxied responses. See [[reverse proxy using Apache HTTP Server|Proxy-ht
 
 ## Rights
 
-The IIIF Presentation and IIIF Image APIs give access to data for open (not confidential) archival content which is older 110 years.
+### Full access 
 
-IIIF Presentation manifests and IIIF Image are available for media with explicit license statements. Setting license statements is a work in progress.
+The IIIF APIs provide full access to image materials where the following conditions are met:
+
+* The archival material is free from restrictions regarding personal data and confidentiality.
+* The image and archival material are rights-labeled with an open license, e.g., Public Domain Mark (PDM), CC-BY or CC0.
+* The archival material is dated older than 110 years.
+
+### Limited access 
+
+The IIIF APIs allow limited access to image materials where the above requirements are met but where the archival material is dated younger than 110 years. To access this image material via IIIF, the user needs to be logged into the [National Archives Database](https://sok.riksarkivet.se/) in one browser tab and make requests to IIIF in another tab. 
+
+All image materials that the user can see when logged in to the National Archives Database can be accessed via IIIF in this way.
 
 ## Find image id from archival record/pid
 
