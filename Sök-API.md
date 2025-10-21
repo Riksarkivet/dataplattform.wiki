@@ -11,6 +11,8 @@ Begränsningar i version 1.0.0.8:
 * RDF-presentationen är inte fullständig
 * RDF-resurser för begrepp mm saknas
 
+Endast resurser som förvaltas av Riksarkivet finns tillgängliga i Sök-API. Resurser som levereras till Nationell arkivdatabas från externa arkivförvarande institutioner är inte tillgängliga.
+
 # API-specifikation
 
 [OpenAPI-definition](https://app.swaggerhub.com/apis/Riksarkivet-Sweden/Riksarkivet-search/0.0.7)
