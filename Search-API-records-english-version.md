@@ -180,6 +180,17 @@ JSON object with these elements:
 |metadata|JSON object with metadata for the item, exact elements depends on object type|
 |_links|JSON object with links to representations of the item<br><br><ul><li>self - the item's linked data URI</li><li>html - web page for the item</li><li>rdf/xml - RDF, serialized as RDF/XML</li><li>json-ld - RDF, serialized as JSON-LD</li><li>ead/ra - EAD-XML, National Archives EAD 2002 schema (archive records only)</li><li>ead/ape - EAD-XML, Archives Portal Europes EAD 2002 schema (archive records only)</li><li>image - URI to IIIF manifest (if available)</li></ul>|
 
+#### Exposure of URI to IIIF manifest in result item
+
+The result item exposes URI to IIIF manifest when the following conditions are met:
+
+* The archival material represented by the result item is digitised, e.g. has image material linked to it.
+* The archival material is free from restrictions regarding personal data and confidentiality.
+* The image and archival material are rights-labeled with an open license, e.g., Public Domain Mark (PDM), CC-BY or CC0.
+* The archival material is dated older than 70 years.
+
+[More information about access to image material via IIIF](https://github.com/Riksarkivet/dataplattform/wiki/IIIF-english-version#rights).
+
 ### Metadata
 
 #### Archive records
