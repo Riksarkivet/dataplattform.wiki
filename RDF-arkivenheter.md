@@ -111,6 +111,16 @@ Records in Context-modellen omfattar information om ett arkivobjekts olika insta
 |-- rico:hasRepresentationType|-- http://data.riksarkivet.se/concept/RicoRepresentationType/Image|
 |schema:image|URI till IIIF-manifest|
 
+## Exponering av URI till IIIF manifest i länkad data representation
+URI till IIIF manifest exponeras när följande förutsättningar är uppfyllda:
+
+* Arkivmaterialet som avses i länkad data representationen är digitiserat, dvs har ett bildmaterial kopplat till sig.
+* Arkivmaterialet är fritt från restriktioner gällande personuppgifter och sekretess.
+* Arkiv- och bildmaterialet är rättighetsmärkt med en öppen licens, t ex Public Domain Mark (PDM), CC-BY eller CC0.
+* Arkivmaterialets datering är äldre än 110 år.
+
+[Mer information om åtkomst till digitiserat arkivmaterial via IIIF](https://github.com/Riksarkivet/dataplattform/wiki/IIIF#r%C3%A4ttigheter).
+
 # Övrigt
 
 |RDF-egenskap|Värde|
