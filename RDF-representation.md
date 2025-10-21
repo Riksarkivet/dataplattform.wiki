@@ -4,6 +4,8 @@ Riksarkivet använder [RDF](https://www.w3.org/RDF/) som representation för ens
 
 Sedan tidigare finns länkade data för topografier, specifikt äldre bebyggelseenheter (byar, gårdar), framtagna i [projektet TORA](https://riksarkivet.se/tora). TORA-resurserna finns lagrade externt i [EntryScape](https://tora.entryscape.net/tora/), som också har en webbtillämpning för sökning och presentation. RDF-representationen i EntryScape skiljer sig marginellt från övriga, t.ex. använder URIerna **https** i stället för **http**.
 
+Endast resurser som förvaltas av Riksarkivet finns tillgängliga som länkade data-representationer. Resurser som levereras till Nationell arkivdatabas från externa arkivförvarande institutioner är inte tillgängliga.
+
 # URIer
 
 RDF-resurserna har en http-URI på domänen **data.riksarkivet.se** som persistent identifierare. 
