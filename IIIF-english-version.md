@@ -181,6 +181,12 @@ https://lbiiif.riksarkivet.se/search/arkis!40008511?q=kaffe
 
 https://lbiiif.riksarkivet.se/search/arkis!A0068583?q=juveler
 
+## Autocomplete
+Autocomplete service returns terms that can be used to perform a search using the Content search service, given minimum one character.
+
+### Example request:
+https://lbiiif.riksarkivet.se/search/arkis!30002046/autocomplete?q=Bro
+
 ## CORS
 
 The IIIF service does not automatically set the response header
