@@ -183,7 +183,11 @@ https://lbiiif.riksarkivet.se/search/arkis!40008511?q=kaffe
 
 https://lbiiif.riksarkivet.se/search/arkis!A0068583?q=juveler
 
+## Autocomplete
+Autocomplete returnerar termer som kan användas för att göra en sökning med hjälp av IIIF Content Search, givet en sökning på minst ett tecken. 
 
+### Exempel på anrop:
+https://lbiiif.riksarkivet.se/search/arkis!30002046/autocomplete?q=Bro
 
 ## CORS
 
