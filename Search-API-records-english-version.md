@@ -90,8 +90,9 @@ The other facets are specific (or have specific value sets) for object types.
 |Type|Topography type|<ul><li>Country</li><li>County</li><li>Bailiwick</li><li>Parish</li><li>Municipality</li><li>Diocese</li><li>Decanate</li><li>Pastorship</li><li>CourtOfAppeal</li><li>Jurisdiction</li><li>Hundred</li><li>DistrictCourt</li><li>MilitaryDivision</li><li>Province</li><li>AncientProvince (Folkland, old swedish division)</li><li>SettlementUnit<br>ParishPart</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
 
 #### Register
-
-_Register becomes available in the Search API: 2026-05-21._
+Registers contains records made of transcribed archival materials, corresponding to the [special databases in the Swedish National Arhives' search service](https://sok.riksarkivet.se/en/specialsok/).
+_Register becomes available in the Search API: 2026-05-21.
+The number of different registers available in the Search API will increase continuously._
 
 |Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
