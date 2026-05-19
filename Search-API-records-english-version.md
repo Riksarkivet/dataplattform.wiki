@@ -95,7 +95,7 @@ _Register becomes available in the Search API: 2026-05-21._
 
 |Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|Type|Typ of register/special database|<ul><li>BirthRecord ([Birth records for Blekinge, Halland's, Jämtland's, Kristianstad's, Malmöhus' and Västernorrland's counties](https://sok.riksarkivet.se/fodelseregister))</li><li>MarriageRecord ([Marriage records for Blekinge, Gotland's, Jämtland's, Kristianstad's, Malmöhus' och Västernorrland's counties](https://sok.riksarkivet.se/vigselregister))</li><li>IndexOfTitleDeedsRecord ([Index of Title Deeds records, Gotland](https://sok.riksarkivet.se/lagfartsregister))</li></ul>|https://data.riksarkivet.se/api/records?text=Alskog&facet=ObjectType:Register;Type:IndexOfTitleDeedsRecord|
+|Type|Type of register/special database|<ul><li>BirthRecord ([Birth records for Blekinge, Halland's, Jämtland's, Kristianstad's, Malmöhus' and Västernorrland's counties](https://sok.riksarkivet.se/fodelseregister))</li><li>MarriageRecord ([Marriage records for Blekinge, Gotland's, Jämtland's, Kristianstad's, Malmöhus' och Västernorrland's counties](https://sok.riksarkivet.se/vigselregister))</li><li>IndexOfTitleDeedsRecord ([Index of Title Deeds records, Gotland](https://sok.riksarkivet.se/lagfartsregister))</li></ul>|https://data.riksarkivet.se/api/records?text=Alskog&facet=ObjectType:Register;Type:IndexOfTitleDeedsRecord|
 
 # Search result
 
