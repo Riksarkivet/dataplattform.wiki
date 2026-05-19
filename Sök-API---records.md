@@ -91,8 +91,8 @@ Villkorsparametrarna kan kombineras.
 |Type|Topografityp|<ul><li>Country (Land)</li><li>County (Län)</li><li>Bailiwick (Fögderi / stad)</li><li>Parish (Socken / församling)</li><li>Municipality (Kommun)</li><li>Diocese (Stift)</li><li>Decanate (Kontrakt)</li><li>Pastorship (Pastorat)</li><li>CourtOfAppeal (Hovrätt)</li><li>Jurisdiction (Domsaga / rådhusrätt)</li><li>Hundred (Härad / stad / skeppslag)</li><li>DistrictCourt (Tingsrätt)</li><li>MilitaryDivision (Militär indelning)</li><li>Province (Landskap)</li><li>AncientProvince (Folkland)</li><li>SettlementUnit (Bebyggelseenhet)<br>ParishPart (Sockendel / skate)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
 
 #### Register
-
-_Register blir tillgängliga i Sök API: 2026-05-21._
+Register innehåller poster skapade från transkriberat arkivmaterial, motsvarande de [specialdatabaser som finns i Riksarkivets söktjänst](https://sok.riksarkivet.se/specialsok/).
+_Register blir tillgängliga i Sök API: 2026-05-21. Antalet tillgängliga register kommer succesivt att öka._
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
