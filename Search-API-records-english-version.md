@@ -53,7 +53,7 @@ The condition parameters may be combined.
 
 |Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
-|ObjectType|Object type, information category|<ul><li>RecordSet (archive record, collection)</li><li>Record (arkiv record, single)</li><li>Agent (authority)</li><li>Topography</li></ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
+|ObjectType|Object type, information category|<ul><li>RecordSet (archive record, collection)</li><li>Record (archive record, single)</li><li>Agent (authority)</li><li>Topography</li><li>Register (register, special databases)</li></ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
 |Place|Place, localization|Place name, can be hierarchical e.g. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge%20län/Karlshamns%20kommun/Asarums%20församling|
 
 The other facets are specific (or have specific value sets) for object types.
@@ -88,6 +88,14 @@ The other facets are specific (or have specific value sets) for object types.
 |Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
 |Type|Topography type|<ul><li>Country</li><li>County</li><li>Bailiwick</li><li>Parish</li><li>Municipality</li><li>Diocese</li><li>Decanate</li><li>Pastorship</li><li>CourtOfAppeal</li><li>Jurisdiction</li><li>Hundred</li><li>DistrictCourt</li><li>MilitaryDivision</li><li>Province</li><li>AncientProvince (Folkland, old swedish division)</li><li>SettlementUnit<br>ParishPart</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
+
+#### Register
+
+_Register becomes available in the Search API: 2026-05-21._
+
+|Facet name|Description|Values|Example|
+|----------|-----------|------|-------|
+|Type|Typ of register/special database|<ul><li>BirthRecord ([Birth records for Blekinge, Halland's, Jämtland's, Kristianstad's, Malmöhus' and Västernorrland's counties](https://sok.riksarkivet.se/fodelseregister))</li><li>MarriageRecord ([Marriage records for Blekinge, Gotland's, Jämtland's, Kristianstad's, Malmöhus' och Västernorrland's counties](https://sok.riksarkivet.se/vigselregister))</li><li>IndexOfTitleDeedsRecord ([Index of Title Deeds records, Gotland](https://sok.riksarkivet.se/lagfartsregister))</li></ul>|https://data.riksarkivet.se/api/records?text=Alskog&facet=ObjectType:Register;Type:IndexOfTitleDeedsRecord|
 
 # Search result
 
@@ -174,7 +182,7 @@ JSON object with these elements:
 |Element|Description|
 |-------|-----------|
 |id|Persistent id (text), differenr format for different object types<br><br><ul><li>Archive record - Base 62-encoded UUID, e.g. **63zworBzgX0hO3dzp9XkbC**</li><li>Authorities - Base 62-encoded UUID, e.g. **iptBxAgXqn6ULG2G9x3yT1**</li><li>Topographies - database id, numeric, up to 9 figures, e.g. **569**</li></ul>|
-|objectType|Object type<br><br><ul><li>RecordSet - arkive record, collection</li><li>Record - archive record, single</li><li>Agent - authority</li><li>Topography - place</li></ul>|
+|objectType|Object type<br><br><ul><li>RecordSet - archive record, collection</li><li>Record - archive record, single</li><li>Agent - authority</li><li>Topography - place</li><li>Register - register/special database record</li></ul>|
 |type|Detailed type, within each object type (text)|
 |caption|Name/title (text)|
 |metadata|JSON object with metadata for the item, exact elements depends on object type|
@@ -258,6 +266,38 @@ The result item exposes URI to IIIF manifest when the following conditions are m
 |referenceCode|Reference code, human readable identity (text)|
 |partOf|Closest superior topographies, array of JSON objects, structure same as for archive records hierarchy|
 |date|Dating (text), NB! the dates are not normalized, there can be other text than just year numbers|
+
+#### Register
+
+##### BirthRecord
+
+|Element|Description|
+|-------|-----------|
+|date|Date of birth or baptism of the child|
+|childsName|Name of the child|
+|fathersName|Name of the father|
+|mothersName|Name of the mother|
+|parish|Birth parish of the child|
+
+##### MarriageRecord
+
+|Element|Description|
+|-------|-----------|
+|groomsName|Name of the groom|
+|bridesName|Name of the bride|
+|parish|Parish where the marrage took place|
+|date|Date of the marriage|
+
+##### IndexOfTitleDeedsRecord
+
+|Element|Description|
+|-------|-----------|
+|parish|Parish (socken)|
+|propertyName|Property name (fastighetsnamn)|
+|taxUnit|Tax unit number (mantal)|
+|year|Year|
+|districtCourtSessions|District court sessions (ting)|
+|paragraph|Paragraf|
 
 ## Links
 
