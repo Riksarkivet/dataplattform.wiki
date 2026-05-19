@@ -54,7 +54,7 @@ Villkorsparametrarna kan kombineras.
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
-|ObjectType|Objekttyp, informationsslag|<ul><li>RecordSet (arkivenhet, samling)</li><li>Record (arkivenhet, enskild)</li><li>Agent (auktoritet)</li><li>Topography (topografi)</li></ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
+|ObjectType|Objekttyp, informationsslag|<ul><li>RecordSet (arkivenhet, samling)</li><li>Record (arkivenhet, enskild)</li><li>Agent (auktoritet)</li><li>Topography (topografi)</li><li>Register (register, specialdatabas)</ul>|https://data.riksarkivet.se/api/records?text=Vång&facet=ObjectType:Topography|
 |Place|Plats, lokalisering|Namn på plats, kan vara hierarkiskt uppbyggt t.ex. *Sverige/Stockholms län/Stockholms kommun*|https://data.riksarkivet.se/api/records?text=stockholm&facet=Place:Sverige/Blekinge%20län/Karlshamns%20kommun/Asarums%20församling|
 
 Övriga facetter är specifika (eller har specifik värdeuppsättning) per objekttyp.
@@ -89,6 +89,14 @@ Villkorsparametrarna kan kombineras.
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
 |Type|Topografityp|<ul><li>Country (Land)</li><li>County (Län)</li><li>Bailiwick (Fögderi / stad)</li><li>Parish (Socken / församling)</li><li>Municipality (Kommun)</li><li>Diocese (Stift)</li><li>Decanate (Kontrakt)</li><li>Pastorship (Pastorat)</li><li>CourtOfAppeal (Hovrätt)</li><li>Jurisdiction (Domsaga / rådhusrätt)</li><li>Hundred (Härad / stad / skeppslag)</li><li>DistrictCourt (Tingsrätt)</li><li>MilitaryDivision (Militär indelning)</li><li>Province (Landskap)</li><li>AncientProvince (Folkland)</li><li>SettlementUnit (Bebyggelseenhet)<br>ParishPart (Sockendel / skate)</li></ul>|https://data.riksarkivet.se/api/records?text=stockholm&facet=ObjectType:Topography;Type:Parish|
+
+#### Register
+
+_Register blir tillgängliga i Sök API: 2026-05-21._
+
+|Facettnamn|Beskrivning|Värden|Exempel|
+|----------|-----------|------|-------|
+|Type|Registertyp|<ul><li>BirthRecord ([Födelseregister för Blekinge, Hallands, Jämtlands, Kristianstads, Malmöhus och Västernorrlands län](https://sok.riksarkivet.se/fodelseregister))</li><li>MarriageRecord ([Vigselregister för Blekinge, Gotlands, Jämtlands, Kristianstads, Malmöhus och Västernorrlands län](https://sok.riksarkivet.se/vigselregister))</li><li>IndexOfTitleDeedsRecord ([Lagfartsregister, Gotland](https://sok.riksarkivet.se/lagfartsregister))</li></ul>|https://data.riksarkivet.se/api/records?text=Alskog&facet=ObjectType:Register;Type:IndexOfTitleDeedsRecord|
 
 # Sökresultat
 
@@ -259,6 +267,45 @@ Resultatposten exponerar URI till IIIF manifest när följande förutsättningar
 |referenceCode|Referenskod, människoläsbar identitet (text)|
 |partOf|Närmast överordnade topografier, array med JSON-objekt, samma struktur som hierarchy för arkivenheter|
 |date|Datering (text), OBS! dateringen är inte normaliserad utan kan innehålla mer text än bara årtal|
+
+#### Register
+
+##### BirthRecord
+
+|Element|Beskrivning|
+|-------|-----------|
+|date|Födelse- eller dopdatum|
+|childsName|Barnets namn|
+|fathersName|Faderns namn|
+|mothersName|Moderns namn|
+|parish|Födelseförsamling|
+|caption|Barnets namn|
+|id|Beständig identifierare för posten|
+
+
+##### MarriageRecord
+
+|Element|Beskrivning|
+|-------|-----------|
+|groomsName|Brudgummens namn|
+|bridesName|Brudens namn|
+|parish|Församling där vigseln ägde rum|
+|date|Datum då vigseln ägde rum|
+|id|Beständig identifierare för posten|
+|caption|Brudgummens efternamn, förnamn - brudens efternamn, förnamn|
+
+##### IndexOfTitleDeedsRecord
+
+|Element|Beskrivning|
+|-------|-----------|
+|parish|Socken|
+|propertyName|Fastighetsnamn|
+|taxUnit|Mantal|
+|year|Årtal|
+|districtCourtSessions|Ting|
+|paragraph|Paragraf|
+|id|Beständig identifierare för posten|
+|caption|Socken - Fastighetsnamn
 
 ## Länkar
 
