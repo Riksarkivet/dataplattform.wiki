@@ -279,9 +279,6 @@ Resultatposten exponerar URI till IIIF manifest när följande förutsättningar
 |fathersName|Faderns namn|
 |mothersName|Moderns namn|
 |parish|Födelseförsamling|
-|caption|Barnets namn|
-|id|Beständig identifierare för posten|
-
 
 ##### MarriageRecord
 
@@ -291,8 +288,6 @@ Resultatposten exponerar URI till IIIF manifest när följande förutsättningar
 |bridesName|Brudens namn|
 |parish|Församling där vigseln ägde rum|
 |date|Datum då vigseln ägde rum|
-|id|Beständig identifierare för posten|
-|caption|Brudgummens efternamn, förnamn - brudens efternamn, förnamn|
 
 ##### IndexOfTitleDeedsRecord
 
@@ -304,8 +299,6 @@ Resultatposten exponerar URI till IIIF manifest när följande förutsättningar
 |year|Årtal|
 |districtCourtSessions|Ting|
 |paragraph|Paragraf|
-|id|Beständig identifierare för posten|
-|caption|Socken - Fastighetsnamn
 
 ## Länkar
 
