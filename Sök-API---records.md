@@ -183,7 +183,7 @@ JSON-objekt med följande element:
 |Element|Beskrivning|
 |-------|-----------|
 |id|Postens persistenta id (text), ser lite olika ut för olika objekttyper<br><br><ul><li>Arkivenheter - Base 62-enkodad UUID, t.ex. **63zworBzgX0hO3dzp9XkbC**</li><li>Auktoriteter - Base 62-enkodad UUID, t.ex. **iptBxAgXqn6ULG2G9x3yT1**</li><li>Topografier - databas-id, numeriskt, upp till 9 siffror, t.ex. **569**</li></ul>|
-|objectType|Objekttyp<br><br><ul><li>RecordSet - arkivenhet, samling</li><li>Record - arkivenhet, enskild</li><li>Agent - auktoritet</li><li>Topography - plats</li></ul>|
+|objectType|Objekttyp<br><br><ul><li>RecordSet - arkivenhet, samling</li><li>Record - arkivenhet, enskild</li><li>Agent - auktoritet</li><li>Topography - plats</li><li>Register - registerpost, post från specialdatabas</ul>|
 |type|Detaljerad typ, inom respektive objekttyp (text)|
 |caption|Namn/titel (text)|
 |metadata|JSON-objekt med metadata om posten, exakt uppsättning element skiljer mellan objekttyperna|
