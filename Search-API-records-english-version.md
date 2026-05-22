@@ -91,8 +91,6 @@ The other facets are specific (or have specific value sets) for object types.
 
 #### Register
 Registers contains records made of transcribed archival materials, corresponding to the [special databases in the Swedish National Arhives' search service](https://sok.riksarkivet.se/en/specialsok/).
-_Register becomes available in the Search API: 2026-05-21.
-The number of different registers available in the Search API will increase continuously._
 
 |Facet name|Description|Values|Example|
 |----------|-----------|------|-------|
