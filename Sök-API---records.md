@@ -92,7 +92,6 @@ Villkorsparametrarna kan kombineras.
 
 #### Register
 Register innehåller poster skapade från transkriberat arkivmaterial, motsvarande de [specialdatabaser som finns i Riksarkivets söktjänst](https://sok.riksarkivet.se/specialsok/).
-_Register blir tillgängliga i Sök API: 2026-05-21. Antalet tillgängliga register kommer succesivt att öka._
 
 |Facettnamn|Beskrivning|Värden|Exempel|
 |----------|-----------|------|-------|
