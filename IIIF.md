@@ -222,7 +222,7 @@ IIIF APIerna ger full åtkomst till bildmaterial där följande förutsättninga
 
 IIIF APIerna tillåter begränsad åtkomst till bildmaterial där ovan krav uppfylls men där arkivmaterialets datering istället är yngre än 110 år. För att nå detta bildmaterial via IIIF behöver användaren vara inloggad i [Riksarkivets söktjänst](https://sok.riksarkivet.se/) i en webbläsarflik och göra anrop mot IIIF i en annan flik. 
 
-Allt bildmaterial som användaren kan se i inloggat läge i Riksarkivets söktjänst går att nå via IIIF på detta sätt.
+Allt bildmaterial som användaren kan se i inloggat läge i Riksarkivets söktjänst och som är märkt med en öppen licens går att nå via IIIF på detta sätt.
 
 
 ## Hitta bild-id från arkivenhet/pid
