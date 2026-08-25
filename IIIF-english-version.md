@@ -225,7 +225,7 @@ The IIIF APIs provide full access to image materials where the following conditi
 
 The IIIF APIs allow limited access to image materials where the above requirements are met but where the archival material is dated younger than 110 years. To access this image material via IIIF, the user needs to be logged into the [National Archives Database](https://sok.riksarkivet.se/) in one browser tab and make requests to IIIF in another tab. 
 
-All image materials that the user can see when logged in to the National Archives Database can be accessed via IIIF in this way.
+All image materials that the user can see when logged in to the National Archives Database and that is labeled with an open license can be accessed via IIIF in this way.
 
 ## Find image id from archival record/pid
 
