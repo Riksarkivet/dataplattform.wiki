@@ -4,10 +4,11 @@ Riksarkivets sök-API är ett REST-API som ger externa system tillgång till sö
 
 Begränsningar i version 1.0.0.8:
 
-* Sökningen omfattar bara tre objekttyper
+* Sökningen omfattar fyra objekttyper
   * Arkiv
   * Auktoriteter (personer och organisationer)
   * Topografier (platser och administrativ indelning)
+  * Register (avskrivna och/eller bearbetade uppgifter hämtade ur arkivhandlingar)
 * RDF-presentationen är inte fullständig
 * RDF-resurser för begrepp mm saknas
 
