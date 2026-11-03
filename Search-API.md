@@ -8,6 +8,7 @@ Limitations in version 1.0.0.8:
   * Archive records
   * Authorities (persons and organizations)
   * Topographies (places and administrative division)
+  * Register (transcribed and/or processed data extracted from archival records)
 * The RDF representation is not complete
 * There are no RDF resources for concepts etc. (the URIs are not dereferencable)
 
