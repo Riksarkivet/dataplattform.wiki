@@ -1,8 +1,8 @@
 [[Swedish version|Sök-API]]
 
-The National Archives Search API is a REST API, giving external systems access to search functions like the [web search service](https://sok.riksarkivet.se/fritext) and provides public information as linked data ([RDF](https://www.w3.org/RDF/)). Presently the Search API is a beta version. Last update of the API: August 2025.
+The National Archives Search API is a REST API, giving external systems access to search functions like the [web search service](https://sok.riksarkivet.se/fritext) and provides public information as linked data ([RDF](https://www.w3.org/RDF/)). Presently the Search API is a beta version. Last update of the API: May 2026.
 
-Limitations in version 1.0.0.8:
+Limitations in version 1.0.0.27:
 
 * The search only covers three object types
   * Archive records
