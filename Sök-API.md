@@ -1,6 +1,6 @@
 [[English version|Search-API]]
 
-Riksarkivets sök-API är ett REST-API som ger externa system tillgång till sökning motsvarande [söktjänstens samsökning](https://sok.riksarkivet.se/fritext) och exponerar publika information som länkade data ([RDF](https://www.w3.org/RDF/)). För närvarande är sök-APIet att betrakta som en beta-version. APIet uppdaterades senast i maj 2026.
+Riksarkivets sök-API är ett REST-API som ger externa system tillgång till sökning motsvarande [söktjänstens samsökning](https://sok.riksarkivet.se/fritext) och exponerar publika information som länkade data ([RDF](https://www.w3.org/RDF/)). Sök-APIet i sin nuvarande form är en beta-version. Under 2027 genomförs omfattande nyutveckling och brytande ändringar kan förekomma. APIet uppdaterades senast i maj 2026.
 
 Begränsningar i version 1.0.0.27:
 
