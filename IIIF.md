@@ -189,6 +189,12 @@ Autocomplete returnerar termer som kan användas för att göra en sökning med 
 ### Exempel på anrop:
 https://lbiiif.riksarkivet.se/search/arkis!30002046/autocomplete?q=Bro
 
+## Ladda ner transkriberad text 
+Det är möjligt att ladda ner transkriberad text i Alto XML. Anropet laddar ner alla Alto XML-filer för en transkriberad volym i en Zip.
+
+### Exempel på anrop:
+https://lbiiif.riksarkivet.se/download/volume/alto/A0038884
+
 ## CORS
 
 IIIF-tjänsten skickar inte automatiskt response header
