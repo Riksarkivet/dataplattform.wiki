@@ -187,6 +187,12 @@ Autocomplete service returns terms that can be used to perform a search using th
 ### Example request:
 https://lbiiif.riksarkivet.se/search/arkis!30002046/autocomplete?q=Bro
 
+## Download transcribed text
+It is possible to download transcribed text as Alto XML. The request downloads all Alto XML-files for one archival volume as a Zip.
+
+### Exemple request:
+https://lbiiif.riksarkivet.se/download/volume/alto/A0038884
+
 ## CORS
 
 The IIIF service does not automatically set the response header
